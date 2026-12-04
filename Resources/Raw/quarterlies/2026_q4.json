@@ -425,25 +425,61 @@
           "addedQuestions": [ "Wo stehen wir heute in der Gefahr die eigentliche Botschaft und den Charakter eines Verkündigers nicht mehr kritisch zu hinterfragen aufgrund seiner beeindruckenden religiösen Leistungen?" ]
         }
       ]
+    },
+    {
+      "number": 10,
+      "title": "Prophetische Autorität und Relevanz",
+      "memoryVerse": "„Denn das Wort Gottes ist lebendig und kräftig und schärfer als jedes zweischneidige Schwert und dringt durch, bis es scheidet Seele und Geist, auch Mark und Bein, und ist ein Richter der Gedanken und Sinne des Herzens.“ (Heb 4,12)",
+      "description": "In dieser Woche haben wir uns mit der Frage beschäftigt, welche Autorität biblische Propheten besitzen und welche Autorität Propheten haben, die nie ein Buch der Bibel verfasst haben.",
+      "startingQuestion": "Wie erhält ein Mensch Autorität?",
+      "questions": [
+        {
+          "label": "Exodus 4,10-16",
+          "passages": [ "ex 4,10-16" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Wie reagiert Gott wohl auf Moses Einwand, nicht gut reden zu können und warum wählt Gott oft gerade Menschen mit Schwächen als seine Boten aus?" ],
+          "applicationQuestion": [ "Wie können wir lernen, eine göttliche Botschaft ernst zu nehmen – auch wenn uns die Schwächen des Boten bewusst sind?" ],
+          "addedQuestions": [ "" ]
+        },
+        {
+          "label": "Matthäus 21,23-27",
+          "passages": [ "mt 21,23-27" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Warum wohl wollten die Hohenpriester und Ältesten die Frage Jesu nach dem Ursprung der Taufe des Johannes nicht beantworten?" ],
+          "applicationQuestion": [ "Wie können wir verhindern, dass persönliche Interessen oder die Meinung anderer Menschen unsere Einstellung zu einer prophetischen Botschaft bestimmen?" ],
+          "addedQuestions": [ "Welche Bedeutung hat die Anerkennung prophetischer Autorität, wenn wir nicht bereit sind, die Botschaft umzusetzen?" ]
+        },
+        {
+          "label": "Hebräer 4,12",
+          "passages": [ "heb 4,12" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Welche Eigenschaften schreibt der Bibelschreiber dem Wort Gottes zu und warum wird es mit einem zweischneidigen Schwert verglichen?" ],
+          "applicationQuestion": [ "Wie können wir Gottes Wort so lesen, dass es nicht nur unser Wissen (Kognition) erweitert, sondern auch unser Denken und Handeln (Ideologie) verändert?" ],
+          "addedQuestions": [ "Warum kann eine jahrhundertealte prophetische Botschaft unser Leben heute noch tiefgreifend verändern?" ]
+        },
+        {
+          "label": "Apostelgeschichte 13,1-2; 1 Korinther 5,1-5",
+          "passages": [ "apg 13,1-2", "1 kor 5,1-5" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Die beiden Bibeltexte vergleichen unterschiedlichen Aufträge. Welche Unterschiede erhält die Gemeinde in Antiochia durch den Heiligen Geist und die Gemeinde in Korinth durch Paulus und worauf gründet sich jeweils die Autorität dieser Anweisungen?" ],
+          "applicationQuestion": [ "Warum braucht eine Gemeinde prophetische Korrektur, Ermutigung und Wegweisung?" ],
+          "addedQuestions": [ "Wodurch zeichnet sich scheinbar geistliche Reife einer Gemeinde aus?" ]
+        },
+        {
+          "label": "2 Samuel 12,7-14; Lukas 7,28",
+          "passages": [ "2 sam 12,7-14", "luk 7,28" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Was berechtigt Nathan dazu, den König David zurechtzuweisen und worin besteht nach Lukas 7,28 die besondere Größe Johannes des Täufers?" ],
+          "applicationQuestion": [ "Wie lässt sich erklären, dass ein Prophet besondere göttliche Autorität besitzen kann, ohne dadurch vor Gott mehr wert zu sein als andere Menschen?" ],
+          "addedQuestions": [ "Was denkst du, warum braucht das Volk Gottes auch heute prophetische Botschaften, die bestehende Autoritäten und gewohnte Denkweisen hinterfragen?" ]
+        }
+      ]
     }
-      //{
-      //  "number": 10,
-      //  "title": "Prophetische Autorität und Relevanz",
-      //  "memoryVerse": "„“ ()",
-      //  "description": "",
-      //  "startingQuestion": "",
-      //  "questions": [
-      //    {
-      //      "label": "",
-      //      "passages": [ "" ],
-      //      "bibleReference": "",
-      //      "bibleText": "",
-      //      "bibleQuestion": [ "" ],
-      //      "applicationQuestion": [ "" ],
-      //      "addedQuestions": [ "" ]
-      //    }
-      //  ]
-      //},
       //{
       //  "number": 11,
       //  "title": "Prophetisches Wirken in entscheidenden Momenten",

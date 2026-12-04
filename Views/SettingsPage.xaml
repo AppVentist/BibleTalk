@@ -23,10 +23,10 @@
                     RadioButtonGroup.GroupName="AppTheme"
                     RadioButtonGroup.SelectedValue="{Binding SelectedTheme, Mode=TwoWay}"
                     Spacing="4">
-                    <Label Text="Erscheinungsbild"
+                    <Label Text="App Design"
                            FontSize="18"
                            FontAttributes="Bold" />
-                    <Label Text="Wähle, ob die App hell oder dunkel angezeigt wird."
+                    <Label Text="Wähle, ob die App hell oder dunkel dargestellt wird."
                            FontSize="13"
                            TextColor="{AppThemeBinding Light={StaticResource LightTextSecondary}, Dark={StaticResource DarkTextSecondary}}"
                            Margin="0,0,0,8" />
