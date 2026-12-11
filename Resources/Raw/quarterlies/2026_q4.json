@@ -465,7 +465,7 @@
           "passages": [ "apg 13,1-2", "1 kor 5,1-5" ],
           "bibleReference": "",
           "bibleText": "",
-          "bibleQuestion": [ "Die beiden Bibeltexte vergleichen unterschiedlichen Aufträge. Welche Unterschiede erhält die Gemeinde in Antiochia durch den Heiligen Geist und die Gemeinde in Korinth durch Paulus und worauf gründet sich jeweils die Autorität dieser Anweisungen?" ],
+          "bibleQuestion": [ "Die beiden Bibeltexte vergleichen unterschiedliche Aufträge. Welche Unterschiede erhält die Gemeinde in Antiochia durch den Heiligen Geist und die Gemeinde in Korinth durch Paulus und worauf gründet sich jeweils die Autorität dieser Anweisungen?" ],
           "applicationQuestion": [ "Warum braucht eine Gemeinde prophetische Korrektur, Ermutigung und Wegweisung?" ],
           "addedQuestions": [ "Wodurch zeichnet sich scheinbar geistliche Reife einer Gemeinde aus?" ]
         },
@@ -479,25 +479,52 @@
           "addedQuestions": [ "Was denkst du, warum braucht das Volk Gottes auch heute prophetische Botschaften, die bestehende Autoritäten und gewohnte Denkweisen hinterfragen?" ]
         }
       ]
-    }
-      //{
-      //  "number": 11,
-      //  "title": "Prophetisches Wirken in entscheidenden Momenten",
-      //  "memoryVerse": "„“ ()",
-      //  "description": "",
-      //  "startingQuestion": "",
-      //  "questions": [
-      //    {
-      //      "label": "",
-      //      "passages": [ "" ],
-      //      "bibleReference": "",
-      //      "bibleText": "",
-      //      "bibleQuestion": [ "" ],
-      //      "applicationQuestion": [ "" ],
-      //      "addedQuestions": [ "" ]
-      //    }
-      //  ]
-      //},
+    },
+    {
+      "number": 11,
+      "title": "Prophetisches Wirken in entscheidenden Momenten",
+      "memoryVerse": "„Gott der HERR tut nichts, er offenbarte denn seinen Ratschluss seinen Knechten, den Propheten.“ (Am 3,7)",
+      "description": "Bevor Gott handelt, warnt er die Menschen durch Propheten, um seinen Willen kundzutun. Das haben wir diese Woche erfahren.",
+      "startingQuestion": "Wie können wir gegen den gesellschaftlichen Strom schwimmen?",
+      "questions": [
+        {
+          "label": "Genesis 6,9; Hebräer 11,7 (vgl. Am 3,7; 2 Pt 2,5) ",
+          "passages": [ "gen 6,9", "heb 11,7" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Noah wandelte mit Gott. Inwiefern hängen sein Handeln und der Bau der Arche mit der göttlichen Warnung zusammen? Was ist so sonderbar daran?" ],
+          "applicationQuestion": [ "Warum sendet Gott gerade vor entscheidenden Ereignissen der Heilsgeschichte prophetische Boten?" ],
+          "addedQuestions": [ "Noah war 120 Jahre lang „Prediger der Gerechtigkeit“. Was verrät uns diese lange Wartezeit über Gottes Absicht mit den Menschen?" ]
+        },
+        {
+          "label": "Richter 4,4-9",
+          "passages": [ "ri 4,4-9" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Welche Aufgabe übernimmt Debora gegenüber Barak und was verrät seine Reaktion über sein Vertrauen in Gottes Verheißung?" ],
+          "applicationQuestion": [ "Wie können wir lernen, Gottes Zusagen zu vertrauen, auch wenn uns menschliche Sicherheiten fehlen?" ],
+          "addedQuestions": [ "Warum benötigen Menschen gerade in Krisenzeiten prophetische Orientierung?" ]
+        },
+        {
+          "label": "1 Könige 18,21",
+          "passages": [ "1 ki 18,21" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Was meint wohl Elia mit dem „Hinken auf beiden Seiten“1 und weshalb fordert er das Volk zu einer eindeutigen Entscheidung auf?" ],
+          "applicationQuestion": [ "Warum fällt es Menschen manchmal schwer, sich konsequent für Gott zu entscheiden, obwohl sie seinen Willen kennen?" ],
+          "addedQuestions": [ "Warum gehört es zur Aufgabe prophetischer Boten, Menschen mit unbequemen Wahrheiten zu konfrontieren und wie kann dies geschehen, ohne ihre Entscheidungsfreiheit einzuschränken?" ]
+        },
+        {
+          "label": "Offenbarung 1,1-3; 19,10",
+          "passages": [ "off 1,1-3", "off 19,10" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Wir haben die Offenbarung Jesu Christi empfangen, um zu erfahren, was in Kürze geschehen soll. Welche Rolle nimmt dabei die Weissagung ein?" ],
+          "applicationQuestion": [ "Gott schenkte der Adventbewegung klare Orientierung durch Ellen G. White. Wie gehen wir mit dieser Verantwortung um?" ],
+          "addedQuestions": [ "Wie können wir prophetische Erkenntnisse so umsetzen, dass sie nicht nur unser Wissen, sondern auch unser Leben verändern?" ]
+        }
+      ]
+    },
       //{
       //  "number": 12,
       //  "title": "Propheteische Offenbarungen der Endzeit",
