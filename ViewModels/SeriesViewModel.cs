@@ -25,7 +25,7 @@ namespace BibleTalk.ViewModels
 
             Series = s;
             Topics.Clear();
-            foreach (var topic in s.Topics)
+            foreach (var topic in s.Topics.OrderByDescending(topic => topic.Number))
                 Topics.Add(new TopicItemViewModel(topic, s));
         }
     }

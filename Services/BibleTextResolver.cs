@@ -23,45 +23,51 @@ namespace BibleTalk.Services
 
         public async Task LoadAsync(IEnumerable<BibleStepViewModel> steps)
         {
-            var withPassages = steps.Where(s => s.Passages.Count > 0).ToList();
-            if (withPassages.Count == 0)
-                return;
+            var stepsToLoad = steps.Where(s => s.Passages.Count > 0 ||
+                s is QuestionStepViewModel { ParallelReferences.Count: > 0 }).ToList();
 
-            foreach (var step in withPassages)
-                step.IsLoadingBibleText = true;
+            foreach (var step in stepsToLoad)
+                step.IsLoadingBibleText = step.Passages.Count > 0;
 
             // Mehrere Schritte teilen sich oft denselben Block, deshalb wird
             // pro Stelle nur einmal nachgeschlagen.
-            var cache = new Dictionary<string, BiblePassage>(StringComparer.OrdinalIgnoreCase);
+            var cache = new Dictionary<string, BiblePassage?>(StringComparer.OrdinalIgnoreCase);
+
+            async Task<IReadOnlyList<BiblePassage>> ResolveAsync(IReadOnlyList<string> references)
+            {
+                var resolved = new List<BiblePassage>();
+                foreach (var reference in references)
+                {
+                    if (!cache.TryGetValue(reference, out var passage))
+                    {
+                        passage = await _bibleService.GetPassageAsync(reference);
+                        cache[reference] = passage;
+                        if (passage is null)
+                            System.Diagnostics.Debug.WriteLine(
+                                $"Bibelstelle nicht auflösbar: \"{reference}\"");
+                    }
+
+                    if (passage is not null)
+                        resolved.Add(passage);
+                }
+                return resolved;
+            }
 
             try
             {
-                foreach (var step in withPassages)
+                foreach (var step in stepsToLoad)
                 {
-                    var resolved = new List<BiblePassage>();
-
-                    foreach (var reference in step.Passages)
+                    if (step.Passages.Count > 0)
                     {
-                        if (!cache.TryGetValue(reference, out var passage))
-                        {
-                            var loaded = await _bibleService.GetPassageAsync(reference);
-
-                            // Unbekannte Angabe still überspringen - der Rest
-                            // der Seite soll trotzdem funktionieren
-                            if (loaded is null)
-                            {
-                                System.Diagnostics.Debug.WriteLine(
-                                    $"Bibelstelle nicht auflösbar: \"{reference}\"");
-                                continue;
-                            }
-
-                            cache[reference] = passage = loaded;
-                        }
-
-                        resolved.Add(passage);
+                        step.ApplyPassages(await ResolveAsync(step.Passages), _bibleService.TranslationName);
+                        step.IsLoadingBibleText = false;
                     }
 
-                    step.ApplyPassages(resolved, _bibleService.TranslationName);
+                    if (step is QuestionStepViewModel { ParallelReferences.Count: > 0 } question)
+                    {
+                        question.TranslationName = _bibleService.TranslationName;
+                        question.ParallelPassages = await ResolveAsync(question.ParallelReferences);
+                    }
                 }
             }
             catch (Exception ex)
@@ -73,7 +79,7 @@ namespace BibleTalk.Services
             }
             finally
             {
-                foreach (var step in withPassages)
+                foreach (var step in stepsToLoad)
                     step.IsLoadingBibleText = false;
             }
         }

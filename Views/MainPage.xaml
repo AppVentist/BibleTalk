@@ -49,7 +49,7 @@
                     </Border>
                 </VerticalStackLayout>
                 <VerticalStackLayout Spacing="8">
-                    <Label Text="Weitere Themen für den Hauskreis" FontSize="22" FontAttributes="Bold" />
+                    <Label Text="Weitere Themen für den Hauskreis" FontSize="22" FontFamily="Lora SemiBold" />
                     <Border StrokeThickness="0" StrokeShape="RoundRectangle 12" Padding="12,4"
                             BackgroundColor="{AppThemeBinding Light=#E3F0E8, Dark=#243930}">
                         <Border.GestureRecognizers>

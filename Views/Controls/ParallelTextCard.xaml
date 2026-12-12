@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentView xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:BibleTalk.ViewModels"
+             xmlns:controls="clr-namespace:BibleTalk.Views.Controls"
+             x:Class="BibleTalk.Views.Controls.ParallelTextCard"
+             x:DataType="vm:QuestionStepViewModel"
+             IsVisible="{Binding HasParallelPassages}">
+
+    <ContentView.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <controls:BiblePassageResources/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </ContentView.Resources>
+
+    <Border Padding="14"
+            Stroke="Transparent"
+            StrokeThickness="0"
+            BackgroundColor="{AppThemeBinding Light={StaticResource LightSurfaceVariant}, Dark={StaticResource DarkSurfaceVariant}}"
+            StrokeShape="RoundRectangle 12">
+
+        <VerticalStackLayout Spacing="8">
+
+            <!-- Kopfzeile klappt die Karte auf/zu -->
+            <Grid ColumnDefinitions="*,Auto">
+                <Grid.GestureRecognizers>
+                    <TapGestureRecognizer Command="{Binding ToggleParallelTextCommand}"/>
+                </Grid.GestureRecognizers>
+                <Label Grid.Column="0"
+                       Text="Paralleltexte"
+                       FontSize="13"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light={StaticResource LightTextSecondary}, Dark={StaticResource DarkTextSecondary}}"/>
+                <Label Grid.Column="1"
+                       Text="&#x25B8;"
+                       FontSize="16"
+                       TextColor="{AppThemeBinding Light={StaticResource LightTextSecondary}, Dark={StaticResource DarkTextSecondary}}">
+                    <Label.Triggers>
+                        <DataTrigger TargetType="Label"
+                                     Binding="{Binding IsParallelTextExpanded}"
+                                     Value="True">
+                            <Setter Property="Rotation" Value="90"/>
+                        </DataTrigger>
+                    </Label.Triggers>
+                </Label>
+            </Grid>
+
+            <VerticalStackLayout Spacing="10"
+                                 IsVisible="{Binding IsParallelTextExpanded}">
+
+                <!-- Aufgelöste Stellen, je Stelle ein Block -->
+                <VerticalStackLayout Spacing="10"
+                                     BindableLayout.ItemsSource="{Binding ParallelPassages}"
+                                     BindableLayout.ItemTemplate="{StaticResource BiblePassageTemplate}"/>
+
+                <!-- Quellenangabe der Übersetzung -->
+                <Label Text="{Binding TranslationName}"
+                       Style="{StaticResource BibleTranslationLabelStyle}"/>
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </Border>
+</ContentView>

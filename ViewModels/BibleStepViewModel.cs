@@ -81,7 +81,7 @@ namespace BibleTalk.ViewModels
 
         // Startet aufgeklappt: der Text wird meist mitgelesen
         [ObservableProperty]
-        private bool isBibleTextExpanded = true;
+        private bool isBibleTextExpanded = false;
 
         [RelayCommand]
         private void ToggleBibleText() => IsBibleTextExpanded = !IsBibleTextExpanded;

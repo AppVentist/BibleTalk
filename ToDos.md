@@ -1,22 +1,20 @@
 # BibleTalk – ToDos
 
-+ "addedQuestions" in allen Einträgen ergänzen
-+ Restlichen Einträge in Philipper einfügen
-+ TabBar? 
-	- images grau angezeigt
-	- Feedback-Formular einrichten
-4. SettingsPage
-    - Design -> Hell / Dunkel
-	- Schriftgröße ändern
-	- AppVentist -> Vision
-	- Programmierer -> vorstellen
++ BibleTalk > anderen Font
++ Sortierung der Bibelgsprächsthemen (letzte oben)
+- Impulse (mögliche Antworten)
+- Vertiefung (bibl. Paralleltexte)
+- Editor (Fragen / Bibeltexte auswählen, die angezeigt werden)
+
+#. SettingsPage
+    - weitere Sprachen (Englisch, Russisch, Französisch, Spanisch)
 	- Teschnische Daten -> Version, Framework, etc.
 	- Rechtliches
 		* Erklärung zur Bibel Lut1912 = gemeinfrei
 		* Impressum
 		* Datenschutzerklärung
 		* Datennutzungserklärung
-5. Weitere Ressourcen anlegen / erstellen
+#. Weitere Ressourcen anlegen / erstellen
 	- Bibelleseplan
 	+ Jüngerschaft
 	+ Hauskreis

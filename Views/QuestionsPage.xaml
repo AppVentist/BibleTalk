@@ -148,8 +148,7 @@
                             <!-- Bibeltext-Karte: liegt in
                                  Views/Controls/BibleTextCard.xaml -->
                             <controls:BibleTextCard Margin="0,24,0,0"/>
-
-                            
+                            <controls:ParallelTextCard Margin="0,12,0,0"/>
 
                         </VerticalStackLayout>
                     </ScrollView>

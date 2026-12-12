@@ -13,7 +13,7 @@
             <Label
                 Text="BibleTalk"
                 FontSize="30"
-                FontAttributes="Bold"
+                FontFamily="Lora SemiBold"
                 Padding="0,0"
                 VerticalTextAlignment="Center" />
             <!-- Textcolor="#2E5797" -->

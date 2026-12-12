@@ -48,6 +48,12 @@ namespace BibleTalk.Models
         // Bewusst NICHT required: Blöcke ohne Angabe zeigen einfach keinen Text.
         public List<string>? Passages { get; init; }
 
+        public List<string>? ParallelPassages { get; init; }
+
+        [JsonIgnore]
+        public IReadOnlyList<string> ValidParallelPassages =>
+            ParallelPassages?.Where(p => !string.IsNullOrWhiteSpace(p)).ToList() ?? [];
+
         [JsonIgnore]
         public bool HasBibleQuestion => BibleQuestion.Count > 0;
 

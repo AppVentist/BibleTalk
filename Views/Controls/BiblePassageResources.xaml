@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ResourceDictionary xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+                    xmlns:models="clr-namespace:BibleTalk.Models"
+                    x:Class="BibleTalk.Views.Controls.BiblePassageResources">
+    <DataTemplate x:Key="BiblePassageTemplate" x:DataType="models:BiblePassage">
+        <VerticalStackLayout Spacing="4">
+            <Label Text="{Binding Title}"
+                   FontSize="13"
+                   FontAttributes="Bold"
+                   TextColor="{AppThemeBinding Light={StaticResource LightPrimary}, Dark={StaticResource DarkPrimary}}"/>
+            <VerticalStackLayout Spacing="3"
+                                 BindableLayout.ItemsSource="{Binding Verses}">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="models:BibleVerse">
+                        <Grid ColumnDefinitions="22,*" ColumnSpacing="4">
+                            <Label Grid.Column="0"
+                                   Text="{Binding Number}"
+                                   FontSize="11"
+                                   TextColor="{AppThemeBinding Light={StaticResource LightTextTertiary}, Dark={StaticResource DarkTextTertiary}}"
+                                   VerticalOptions="Start"
+                                   Margin="0,3,0,0"/>
+                            <Label Grid.Column="1"
+                                   Text="{Binding Text}"
+                                   FontSize="15"
+                                   LineHeight="1.4"/>
+                        </Grid>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </VerticalStackLayout>
+        </VerticalStackLayout>
+    </DataTemplate>
+    <Style x:Key="BibleTranslationLabelStyle" TargetType="Label">
+        <Setter Property="FontSize" Value="11"/>
+        <Setter Property="TextColor" Value="{AppThemeBinding Light={StaticResource LightTextTertiary}, Dark={StaticResource DarkTextTertiary}}"/>
+    </Style>
+</ResourceDictionary>

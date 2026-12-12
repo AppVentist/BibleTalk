@@ -153,6 +153,7 @@ namespace BibleTalk.ViewModels
                 // einem Namen, der später mit einem anderen Heft kollidiert.
                 var canStoreNotes = _series is not null && question.ShowNote;
                 var firstInSection = true;
+                var parallelReferences = question.ValidParallelPassages;
 
                 void Add(IEnumerable<string>? texts, QuestionKind kind)
                 {
@@ -190,7 +191,8 @@ namespace BibleTalk.ViewModels
                             question.NotePrompt,
                             canStoreNotes)
                         {
-                            IsFirstInSection = firstInSection
+                            IsFirstInSection = firstInSection,
+                            ParallelReferences = parallelReferences
                         });
                         firstInSection = false;
                     }

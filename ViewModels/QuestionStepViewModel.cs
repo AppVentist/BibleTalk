@@ -1,4 +1,7 @@
+using BibleTalk.Models;
 using BibleTalk.Services;
+using CommunityToolkit.Mvvm.ComponentModel;
+using CommunityToolkit.Mvvm.Input;
 
 namespace BibleTalk.ViewModels
 {
@@ -45,6 +48,20 @@ namespace BibleTalk.ViewModels
 
         public QuestionKind Kind { get; }
         public string Text { get; }
+
+        public IReadOnlyList<string> ParallelReferences { get; init; } = [];
+
+        [ObservableProperty]
+        [NotifyPropertyChangedFor(nameof(HasParallelPassages))]
+        private IReadOnlyList<BiblePassage> parallelPassages = [];
+
+        public bool HasParallelPassages => ParallelPassages.Count > 0;
+
+        [ObservableProperty]
+        private bool isParallelTextExpanded;
+
+        [RelayCommand]
+        private void ToggleParallelText() => IsParallelTextExpanded = !IsParallelTextExpanded;
 
         // Kopfzeile über der Frage, z. B. "Abschnitt 2 · Anwendungsfrage"
         public string SectionHeader => $"Abschnitt {SectionNumber} · {KindLabel}";
