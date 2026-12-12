@@ -14,7 +14,7 @@
                 <Grid.GestureRecognizers>
                     <TapGestureRecognizer Command="{Binding ToggleImpulseAnswersCommand}"/>
                 </Grid.GestureRecognizers>
-                <Label Text="Antwortimpulse"
+                <Label Text="Mögliche Antworten"
                        FontSize="13"
                        FontAttributes="Bold"
                        TextColor="{Binding ImpulseAnswersTextColor}"/>

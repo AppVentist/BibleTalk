@@ -533,19 +533,31 @@
         {
           "label": "Genesis 6,9; Hebräer 11,7 (vgl. Am 3,7; 2 Pt 2,5) ",
           "passages": [ "gen 6,9", "heb 11,7" ],
-          "parallelPassages": ["Am 3,7"],
+          "parallelPassages": [ "Am 3,7", "2 Chr 36,15-16", "2 Pt 2,5", "Mt 25,37-39", "Off 14,6-12", "2 Pt 3,9-14" ],
           "bibleReference": "",
           "bibleText": "",
-          "bibleQuestion": [ "Noah wandelte mit Gott. Inwiefern hängen sein Handeln und der Bau der Arche mit der göttlichen Warnung zusammen? Was ist so sonderbar daran?" ],
+          "bibleQuestion": [ "Noah wandelte mit Gott. Inwiefern hängen sein Handeln und der Bau der Arche mit der göttlichen Warnung zusammen? Was ist so sonderbar daran?" ],          
+          "applicationQuestion": [ "Warum sendet Gott gerade vor entscheidenden Ereignissen der Heilsgeschichte prophetische Boten?" ],
+          "addedQuestions": [ "Noah war 120 Jahre lang „Prediger der Gerechtigkeit“. Was verrät uns diese lange Wartezeit über Gottes Absicht mit den Menschen?" ],
           "impulseAnswers": {
             "b1": [
-              "Gottes Warnung ernst nehmen",
-              "Vertrauen durch den Bau der Arche zeigen",
-              "Handeln, bevor die Gefahr sichtbar wird"
+              "Vertrautheit mit Gott ermöglicht Gehorsam",
+              "Sichtbarer Ausdruck eines unsichtbaren Glaubens",
+              "Vertrauen auf Gottes Wort trotz fehlender sichtbarer Beweise"
+            ],
+            "a1": [
+              "Ausdruck seiner Liebe und Barmherzigkeit",
+              "Möglichkeit zur Umkehr",
+              "Vorbereitung auf bevorstehende Ereignisse",
+              "Orientierung in Zeiten geistlicher Krisen",
+              "Rettung statt bloßer Ankündigung des Gerichts"
+            ],
+            "z1": [
+              "Verantwortung für die Weitergabe der göttlichen Botschaft",
+              "Übereinstimmung von Verkündigung und Lebensführung",
+              "Warnung mit einer Botschaft der Hoffnung verbinden"
             ]
-          },
-          "applicationQuestion": [ "Warum sendet Gott gerade vor entscheidenden Ereignissen der Heilsgeschichte prophetische Boten?" ],
-          "addedQuestions": [ "Noah war 120 Jahre lang „Prediger der Gerechtigkeit“. Was verrät uns diese lange Wartezeit über Gottes Absicht mit den Menschen?" ]
+          }
         },
         {
           "label": "Richter 4,4-9",

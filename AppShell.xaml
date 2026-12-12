@@ -21,11 +21,11 @@
             <Image 
                 Source="logo.png"
                 Grid.Column="2"
-                HeightRequest="60"
-                WidthRequest="60"
+                HeightRequest="70"
+                WidthRequest="70"
                 HorizontalOptions="End"
                 VerticalOptions="Center"
-                Margin="0,0,15,0">
+                Margin="0,0,10,0">
                 <Image.GestureRecognizers>
                     <TapGestureRecognizer Tapped="OnLogoTapped"/>
                 </Image.GestureRecognizers>

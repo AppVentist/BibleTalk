@@ -36,7 +36,7 @@
                     <TapGestureRecognizer Command="{Binding ToggleBibleTextCommand}"/>
                 </Grid.GestureRecognizers>
                 <Label Grid.Column="0"
-                       Text="Bibeltext"
+                       Text="Bibeltext zur Frage"
                        FontSize="13"
                        FontAttributes="Bold"
                        TextColor="{AppThemeBinding Light={StaticResource LightTextSecondary}, Dark={StaticResource DarkTextSecondary}}"/>

@@ -31,10 +31,10 @@
 
             <Label Text="AppVentist" Style="{StaticResource SubHeadline}" />
             <Border Style="{StaticResource BrandCard}">
-                <VerticalStackLayout Padding="22" Spacing="10">
-                    <Border StrokeShape="RoundRectangle 10" WidthRequest="245">
+                <VerticalStackLayout Padding="12" Spacing="10">
+                    <Border StrokeShape="RoundRectangle 10" WidthRequest="330">
                         <Image Source="logo_appventist_white.png"
-                           HeightRequest="81"
+                           HeightRequest="110"
                            Aspect="AspectFit" />
                     </Border>
                     <Label Text="AppVentist entwickelt digitale Tools. Sie stärken den Glauben, fördern Jüngerschaft und preisen Gott durch das ewige Evangelium – bis Jesus wiederkommt!"
