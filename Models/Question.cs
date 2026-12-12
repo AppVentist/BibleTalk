@@ -36,6 +36,9 @@ namespace BibleTalk.Models
         // Beliebig viele Zusatzfragen
         public List<string>? AddedQuestions { get; init; }
 
+        // Stichworte pro Frage im Block, z. B. b1, a1 oder z1.
+        public Dictionary<string, List<string>?>? ImpulseAnswers { get; init; }
+
         // Optional: Bibelstelle zur Frage, z. B. "Joh 15,9-17"
         public string? BibleReference { get; init; }
 

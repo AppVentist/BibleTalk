@@ -49,6 +49,16 @@ namespace BibleTalk.ViewModels
         public QuestionKind Kind { get; }
         public string Text { get; }
 
+        public IReadOnlyList<string> ImpulseAnswers { get; init; } = [];
+        public bool HasImpulseAnswers => ImpulseAnswers.Count > 0;
+        public Color ImpulseAnswersTextColor => Kind == QuestionKind.Application ? Colors.Black : Colors.White;
+
+        [ObservableProperty]
+        private bool isImpulseAnswersExpanded;
+
+        [RelayCommand]
+        private void ToggleImpulseAnswers() => IsImpulseAnswersExpanded = !IsImpulseAnswersExpanded;
+
         public IReadOnlyList<string> ParallelReferences { get; init; } = [];
 
         [ObservableProperty]

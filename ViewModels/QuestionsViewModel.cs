@@ -172,9 +172,9 @@ namespace BibleTalk.ViewModels
 
                         indexInKind++;
 
+                        var questionKey = $"{QuestionStepViewModel.KindKey(kind)}{indexInKind}";
                         var noteKey = canStoreNotes
-                            ? _notes.BuildKey(_series!, topicValue,
-                                  $"{blockId}_{QuestionStepViewModel.KindKey(kind)}{indexInKind}")
+                            ? _notes.BuildKey(_series!, topicValue, $"{blockId}_{questionKey}")
                             : null;
 
                         Steps.Add(new QuestionStepViewModel(
@@ -192,7 +192,11 @@ namespace BibleTalk.ViewModels
                             canStoreNotes)
                         {
                             IsFirstInSection = firstInSection,
-                            ParallelReferences = parallelReferences
+                            ParallelReferences = parallelReferences,
+                            ImpulseAnswers = question.ImpulseAnswers?.GetValueOrDefault(questionKey)
+                                ?.Where(answer => !string.IsNullOrWhiteSpace(answer))
+                                .Select(answer => answer.Trim())
+                                .ToArray() ?? []
                         });
                         firstInSection = false;
                     }
