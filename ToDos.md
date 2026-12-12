@@ -1,11 +1,6 @@
 # BibleTalk – ToDos
 
-+ BibleTalk > anderen Font
-+ Sortierung der Bibelgsprächsthemen (letzte oben)
-+ Impulse (mögliche Antworten)
-- Logo > Light + Dark ersetzen
 - Notificationfenster > Updateinfos bzw. Uploadinfos oder Sabbatgruß
-- Vertiefung (bibl. Paralleltexte)
 - Editor (Fragen / Bibeltexte auswählen, die angezeigt werden)
 
 #. SettingsPage

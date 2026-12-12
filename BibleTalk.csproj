@@ -35,7 +35,8 @@
 
 		<!-- Versions -->
 		<ApplicationDisplayVersion>2.1.0</ApplicationDisplayVersion>
-		<ApplicationVersion>1</ApplicationVersion>
+		<BuildNumberFile>$(MSBuildProjectDirectory)/BuildNumber.txt</BuildNumberFile>
+		<ApplicationVersion>$([System.IO.File]::ReadAllText('$(BuildNumberFile)').Trim())</ApplicationVersion>
     <PackageVersion>$(ApplicationDisplayVersion)</PackageVersion>
 
 		<!-- To develop, package, and publish an app to the Microsoft Store, see: https://aka.ms/MauiTemplateUnpackaged -->
@@ -86,4 +87,11 @@
 	</ItemGroup>
 
 
+	<!-- Nach erfolgreichem Android-Build die Nummer für den nächsten Build speichern. -->
+	<Target Name="IncrementBuildNumber" AfterTargets="Build"
+	        Condition="'$(DesignTimeBuild)' != 'true' And '$(TargetFramework)' == 'net10.0-android'">
+		<WriteLinesToFile File="$(BuildNumberFile)"
+		                  Lines="$([MSBuild]::Add($(ApplicationVersion), 1))"
+		                  Overwrite="true" />
+	</Target>
 </Project>

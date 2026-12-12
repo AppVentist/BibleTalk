@@ -19,7 +19,7 @@
                        FontAttributes="Bold"
                        TextColor="{Binding ImpulseAnswersTextColor}"/>
                 <Label Grid.Column="1"
-                       Text="&#x25B8;"
+                       Text="&#x25B8;"                       
                        FontSize="16"
                        TextColor="{Binding ImpulseAnswersTextColor}">
                     <Label.Triggers>
@@ -45,7 +45,7 @@
                                 </Style>
                             </Grid.Resources>
                             <Label Text="•"/>
-                            <Label Grid.Column="1" Text="{Binding .}"/>
+                            <Label Grid.Column="1" Text="{Binding .}" FontAttributes="Italic"/>
                         </Grid>
                     </DataTemplate>
                 </BindableLayout.ItemTemplate>

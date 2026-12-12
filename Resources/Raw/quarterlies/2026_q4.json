@@ -562,32 +562,94 @@
         {
           "label": "Richter 4,4-9",
           "passages": [ "ri 4,4-9" ],
-          "parallelPassages": [],
+          "parallelPassages": [ "Am 3,7", "2 Chr 20,20", "Spr 19,18", "1 Thess 5,20-21", "Apg 17,11", "Off 22,8-9" ],
           "bibleReference": "",
           "bibleText": "",
           "bibleQuestion": [ "Welche Aufgabe übernimmt Debora gegenüber Barak und was verrät seine Reaktion über sein Vertrauen in Gottes Verheißung?" ],
           "applicationQuestion": [ "Wie können wir lernen, Gottes Zusagen zu vertrauen, auch wenn uns menschliche Sicherheiten fehlen?" ],
-          "addedQuestions": [ "Warum benötigen Menschen gerade in Krisenzeiten prophetische Orientierung?" ]
+          "addedQuestions": [ "Warum benötigen Menschen gerade in Krisenzeiten prophetische Orientierung?" ],
+          "impulseAnswers": {
+            "b1": [
+              "Vermittlung eines göttlichen Auftrags",
+              "Unsicherheit angesichts der Herausforderung",
+              "Vertrauen in die prophetische Botin"
+            ],
+            "a1": [
+              "Beschäftigung mit Gottes Verheißungen",
+              "Erinnerung an bisherige Glaubenserfahrungen",
+              "Mut zu konkreten Glaubensschritten",
+              "Ermutigung durch andere Gläubige",
+              "Vertrauen auf Gottes Möglichkeiten statt auf die eigenen Fähigkeiten"
+            ],
+            "z1": [
+              "Eingeschränkte menschliche Wahrnehmung",
+              "Gefahr von Angst und Orientierungslosigkeit",
+              "Korrektur menschlicher Fehlentscheidungen",
+              "Ausrichtung auf Gottes Willen statt auf menschliche Interessen"
+            ]
+          }
         },
         {
           "label": "1 Könige 18,21",
           "passages": [ "1kön 18,21" ],
-          "parallelPassages": [],
+          "parallelPassages": [ "Mt 6,24", "Joh 12,42-43", "Jak 1,22", "Hes 33,7-11", "1 Kor 14,3", "Eph 4,15", "Off 3,19-20" ],
           "bibleReference": "",
           "bibleText": "",
           "bibleQuestion": [ "Was meint wohl Elia mit dem „Hinken auf beiden Seiten“ und weshalb fordert er das Volk zu einer eindeutigen Entscheidung auf?" ],
           "applicationQuestion": [ "Warum fällt es Menschen manchmal schwer, sich konsequent für Gott zu entscheiden, obwohl sie seinen Willen kennen?" ],
-          "addedQuestions": [ "Warum gehört es zur Aufgabe prophetischer Boten, Menschen mit unbequemen Wahrheiten zu konfrontieren und wie kann dies geschehen, ohne ihre Entscheidungsfreiheit einzuschränken?" ]
+          "addedQuestions": [ "Warum gehört es zur Aufgabe prophetischer Boten, Menschen mit unbequemen Wahrheiten zu konfrontieren und wie kann dies geschehen, ohne ihre Entscheidungsfreiheit einzuschränken?" ],
+          "impulseAnswers": {
+            "b1": [
+              "Geistliche Unentschlossenheit",
+              "Vermischung von Wahrheit und Irrtum",
+              "Fehlende Konsequenz zwischen Glauben und Handeln",
+              "Aufruf zur konsequenten Nachfolge"
+            ],
+            "a1": [
+              "Angst vor den Konsequenzen",
+              "Gesellschaftlicher Druck",
+              "Festhalten an Gewohnheiten",
+              "Geistliches Wissen statt persönliche Überzeugung"              
+            ],
+            "z1": [
+              "Aufdeckung geistlicher Fehlentwicklungen",
+              "Wiederherstellung der Beziehung zu Gott",
+              "Wahrheit ohne Zwang",
+              "Vorbereitung auf entscheidende Ereignisse der Heilsgeschichte"
+            ]
+          }
         },
         {
           "label": "Offenbarung 1,1-3; 19,10",
           "passages": [ "off 1,1-3", "off 19,10" ],
-          "parallelPassages": [],
+          "parallelPassages": [ "Jak 1,22-25", "2 Pt 3,11-14", "Jes 46,9-10", "Joh 13,19", "Joh 145,29" ],
           "bibleReference": "",
           "bibleText": "",
           "bibleQuestion": [ "Wir haben die Offenbarung Jesu Christi empfangen, um zu erfahren, was in Kürze geschehen soll. Welche Rolle nimmt dabei die Weissagung ein?" ],
           "applicationQuestion": [ "Gott schenkte der Adventbewegung klare Orientierung durch Ellen G. White. Wie gehen wir mit dieser Verantwortung um?" ],
-          "addedQuestions": [ "Wie können wir prophetische Erkenntnisse so umsetzen, dass sie nicht nur unser Wissen, sondern auch unser Leben verändern?" ]
+          "addedQuestions": [ "Wie können wir prophetische Erkenntnisse so umsetzen, dass sie nicht nur unser Wissen, sondern auch unser Leben verändern?" ],
+          "impulseAnswers": {
+            "b1": [
+              "Der Ausdruck „Geist der Weissagung“ (pneûma tês prophēteías) bezeichnet in Offb 19,10 grundsätzlich das prophetische Wirken des Geistes und nicht ausschließlich die Schriften Ellen Whites",
+              "Richtschnur meines Lebens",
+              "Persönliche Veränderung durch Gottes Wort",
+              "Schutz vor geistlicher Gleichgültigkeit",
+              "Vorbereitung auf bevorstehende Ereignisse"
+            ],
+            "a1": [
+              "Als geistliche Orientierung",
+              "Als Motivation für persönliche Veränderung",
+              "Als das 'kleine Licht' welches auf das große Licht der Bibel hinweist",
+              "Negativ: ablehnende oder verkehrte Haltung zu EGW (Bsp. als Kommentar, keine prophetische Autorität)"
+            ],
+            "z1": [
+              "Persönliche Prioritäten hinterfragen",
+              "Entscheidungen im Licht der Bibel treffen",
+              "Bereitschaft zur persönlichen Veränderung",
+              "Geistliche Wachsamkeit ohne Fanatismus",
+              "Bewusstes Leben in der Erwartung der Wiederkunft Jesu"
+            ]
+          }
         }
       ]
     },

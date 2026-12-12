@@ -50,7 +50,14 @@
                     <Label Text="Geistliche Fragen. Biblische Antworten." HorizontalOptions="Center" VerticalOptions="Center" FontSize="14" HorizontalTextAlignment="Center" TextColor="White" />
                     <Label Text="developed by AppVentist" FontSize="14" HorizontalOptions="Center" HorizontalTextAlignment="Center" TextColor="White" />                    
                     <Label Text="" FontSize="14" HorizontalOptions="Center" />
-                    <Label Text="{Binding Source={x:Static maui:AppInfo.Current}, Path=VersionString, StringFormat='Version {0}'}" FontSize="12" HorizontalOptions="Center" TextColor="White" />
+                    <Label FontSize="12" HorizontalOptions="Center" TextColor="White">
+                        <Label.Text>
+                            <MultiBinding StringFormat="Version {0} ({1})">
+                                <Binding Source="{x:Static maui:AppInfo.Current}" Path="VersionString" />
+                                <Binding Source="{x:Static maui:AppInfo.Current}" Path="BuildString" />
+                            </MultiBinding>
+                        </Label.Text>
+                    </Label>
                     <Label Text="AppVentist © 2026" FontSize="12" HorizontalOptions="Center" TextColor="White" />                    
                 </VerticalStackLayout>
             </Border>
