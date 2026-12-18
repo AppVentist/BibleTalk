@@ -412,7 +412,7 @@
           "bibleQuestion": [ "Warum konnten die Jünger die prophetischen Aussagen über den Messias zunächst nicht verstehen, obwohl sie die Heilige Schrift kannten?" ],
           "applicationQuestion": [ "Wie geht Jesus vor und welche Auswirkungen hat die Bibelstunde auf die Jünger?" ],
           "addedQuestions": [ "Wie können wir verhindern in unserem Glaubensleben „blind“ für Gottes Botschaft zu sein?" ]
-        }        
+        }
       ]
     },
     {
@@ -536,7 +536,7 @@
           "parallelPassages": [ "Am 3,7", "2 Chr 36,15-16", "2 Pt 2,5", "Mt 25,37-39", "Off 14,6-12", "2 Pt 3,9-14" ],
           "bibleReference": "",
           "bibleText": "",
-          "bibleQuestion": [ "Noah wandelte mit Gott. Inwiefern hängen sein Handeln und der Bau der Arche mit der göttlichen Warnung zusammen? Was ist so sonderbar daran?" ],          
+          "bibleQuestion": [ "Noah wandelte mit Gott. Inwiefern hängen sein Handeln und der Bau der Arche mit der göttlichen Warnung zusammen? Was ist so sonderbar daran?" ],
           "applicationQuestion": [ "Warum sendet Gott gerade vor entscheidenden Ereignissen der Heilsgeschichte prophetische Boten?" ],
           "addedQuestions": [ "Noah war 120 Jahre lang „Prediger der Gerechtigkeit“. Was verrät uns diese lange Wartezeit über Gottes Absicht mit den Menschen?" ],
           "impulseAnswers": {
@@ -609,7 +609,7 @@
               "Angst vor den Konsequenzen",
               "Gesellschaftlicher Druck",
               "Festhalten an Gewohnheiten",
-              "Geistliches Wissen statt persönliche Überzeugung"              
+              "Geistliches Wissen statt persönliche Überzeugung"
             ],
             "z1": [
               "Aufdeckung geistlicher Fehlentwicklungen",
@@ -652,41 +652,187 @@
           }
         }
       ]
-    }
-      //{
-      //  "number": 12,
-      //  "title": "Propheteische Offenbarungen der Endzeit",
-      //  "memoryVerse": "",
-      //  "description": "",
-      //  "startingQuestion": "",
-      //  "questions": [
-      //    {
-      //      "label": "",
-      //      "passages": [ "" ],
-      //      "bibleReference": "",
-      //      "bibleText": "",
-      //      "bibleQuestion": [ "" ],
-      //      "applicationQuestion": [ "" ],
-      //      "addedQuestions": [ "" ]
-      //    }
-      //  ]
-      //},
-      //{
-      //  "number": 13,
-      //  "title": "Der Segen der prophetischen Rede",
-      //  "memoryVerse": "",
-      //  "description": "",
-      //  "startingQuestion": "",
-      //  "questions": [
-      //    {
-      //      "label": "",
-      //      "passages": [ "" ],
-      //      "bibleReference": "",
-      //      "bibleText": "",
-      //      "bibleQuestion": [ "" ],
-      //      "applicationQuestion": [ "" ],
-      //      "addedQuestions": [ "" ]
+    },
+    {
+      "number": 12,
+      "title": "Propheteische Offenbarungen der Endzeit",
+      "memoryVerse": "„Und nach diesem will ich meinen Geist ausgießen über alles Fleisch, und eure Söhne und Töchter sollen weissagen, eure Alten sollen Träume haben, und eure Jünglinge sollen Gesichte sehen. Auch will ich zur selben Zeit über Knechte und Mägde meinen Geist ausgießen.“ (Joel 3,1-2)",
+      "description": "In dieser Woche haben wir uns mit der Gabe der Prophetie zur Endzeit befasst und mit der Rolle des prophetischen Dienstes Ellen G. Whites.",
+      "startingQuestion": "In welchen Situationen bist du dankbar dafür, dass dich jemand rechtzeitig auf etwas aufmerksam macht?",
+      "questions": [
+        {
+          "label": "Joel 3,1-5",
+          "passages": [ "joel 3,1-5" ],
+          "parallelPassages": [ "Röm 10,9-13", "Apg 2,16-21", "1 Thess 5,19-21", "Num 11,25-29" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Warum wohl betont Gott in diesem Abschnitt, dass er seinen Geist über Söhne und Töchter, Alte und Junge sowie Knechte und Mägde ausgießen wird?" ],
+          "applicationQuestion": [ "Wie können wir uns als Gemeinde und persönlich auf die verheißene Ausgießung des Heiligen Geistes vorbereiten?" ],
+          "addedQuestions": [ "Warum ist die prophetische Gabe gerade in der Endzeit für das Volk Gottes von besonderer Bedeutung?" ],
+          "impulseAnswers": {
+            "b1": [
+              "Geistliche Gaben sind unabhängig von Geschlecht, Alter oder sozialem Status",
+              "Jeder Gläubige kann von Gott berufen und gebraucht werden",
+              "Endzeitliche Verkündigung ist eine Aufgabe der gesamten Gemeinde"
+            ],
+            "a1": [
+              "Gebet um den Heiligen Geist",
+              "Bereitschaft zur Umkehr und Bekenntnis eigener Sünden",
+              "Beteiligung am Missionsauftrag Jesu und dem Willen Gottes"
+            ],
+            "z1": [
+              "Orientierung in Zeiten der Verunsicherung",
+              "Ruf zu biblischen Wahrheiten",
+              "Korrektur geislticher Entwicklungen",
+              "Vorbereitung auf die Wiederkunft Jesu"
+            ]
+          }
+        },
+        {
+          "label": "Apostelgeschichte 2,14-16",
+          "passages": [ "apostelgeschichte 2,14-16" ],
+          "parallelPassages": [ "Apg 1,7-8", "Apg 2,33", "Lk 24,44-45", "2 Pt 1,19-21" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Wie widerlegt Petrus hier den Vorwurf der Trunkenheit und warum verweist er dabei auf den Propheten Joel?" ],
+          "applicationQuestion": [ "Warum benötigen wir die Heilige Schrift, um das Wirken Gottes in unserer Zeit richtig zu erkennen? Was ist mit denen, die andere Schriften lesen?", "Wie können wir dem Beispiel des Petrus folgen, wenn MEnschen unseren Glauben oder Gottes Vorhersagen missverstehen?" ],
+          "addedQuestions": [ "Was können wir aus dem Pfingstereignis für die endzeitliche Gemeinde lernen?" ],
+          "impulseAnswers": {
+            "b1": [
+              "Hinweis auf die frühe Tageszeit (dritte Stunde = ca. 9 Uhr)",
+              "Offenbarung des göttlichen Ursprungs der Geistausgießung",
+              "Hinweis auf die Zuverlässigkeit der Weissagungen"
+            ],
+            "a1": [
+              "Bibel offenbart Gottes Absichten",
+              "Heilige Geist setzt heilsgeschichtliche Ereignisse heute fort",
+              "Schutz vor Irrlehren / Irrlehrern"
+            ],
+            "a2": [
+              "Ruhig, fair und respektvoll reagieren",
+              "Fragen und Zweifel ernst nehmen",
+              "Biblisch fundierte Argumente vorbringen",
+              "Glaubenszeugnis ablegen"
+            ],
+            "z1": [
+              "Gott bereitet die Gemeinde auf heilsgeschichtliche Ereignisse vor",
+              "Gottes Verheißungen erfüllen sich zuverlässig",
+              "Erwartung des Spätregens vor der Wiederkunft Jesu",
+              "Pfingsten als Vorbild für endzeitliche Gemeinde"
+            ]
+          }
+        },
+        {
+          "label": "Epheser 4,11-14",
+          "passages": [ "epheser 4,11-14" ],
+          "parallelPassages": [ "Röm 12,4-8", "1 Kor 12,27-28", "1 Kor 14,3-5", "2 Tim 3,16-17", "Mt 24,24" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Welche Ziele werden verfolgt mit der Gabe der Propheten und den anderen geistlichen Diensten?" ],
+          "applicationQuestion": [ "Wie entdecke ich meine geistliche Gabe?" ],
+          "addedQuestions": [ "Wie werden wir als Gemeinde \"mündig\" bzw. vor falschen Lehren bewahrt (V. 14)?" ],
+          "impulseAnswers": {
+            "b1": [
+              "Zurüstung der Gemeindeglieder (katartismos) für den Dienst",
+              "Förderung des geistlichen Wachstums (diakonia) durch aktive Beteiligung am Missionsauftrag Jesu",
+              "Erbauung der Gemeinde (oikodome) zur Einheit"
+            ],
+            "a1": [
+              "Durch Gebet und Bibelstudium",
+              "Wachsam sein für Interessen des Gemeindedienstes",
+              "Unterschiedliche Dienste in der Gemeinde ausprobieren",
+              "Andere Gläubige befragen, welche Gaben sie in mir erkennen",
+              "Empfangene Gaben fördern und einbringen"
+            ],
+            "z1": [
+              "Durch geistliche Gaben in der Gemeinde",
+              "In dem ich weiß, was geschrieben steht",
+              "Irrlehren entstehen durch Unwissenheit oder Manipulation anderer",
+              "gr. kybeia bezeichnet ursprünglich ein Würfelspiel und steht für betrügerisches Verhalten"
+            ]
+          }
+        },
+        {
+          "label": "Offenbarung 12,17; 19,10",
+          "passages": [ "offenbarung 12,17", "offenbarung 19,10" ],
+          "parallelPassages": [ "Off 1,1-2", "Off 22,8-9", "Jes 8,19-20" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Welche beiden Merkmale der Übrigen nennt die Offenbarung und wie hilft sie uns dabei, das zweite Merkmal zu verstehen?" ],
+          "applicationQuestion": [ "Wie können wir als Adventgemeinde die uns anvertraute prophetische Gabe – im Leben Ellen G. Whites – verantwortungsvoll nutzen?" ],
+          "addedQuestions": [ "Wie gehen wir mit denjenigen um, die diese Gabe ablehnen?" ],
+          "impulseAnswers": {
+            "b1": [
+              "Treue gegenüber den Geboten Gottes",
+              "Festhalten am Zeugnis Jesu",
+              "Zusammenhang zwischen dem Zeugnis Jesu under prophetischen Gabe",
+              "Prophetische Gabe als Orientierung"
+            ],
+            "a1": [
+              "Schriften Ellen G. Whites lesen",
+              "Die Ratschläge im persönlichen Leben umsetzen",
+              "Bereitschaft, sich korrigieren zu lassen"
+            ],
+            "z1": [
+              "Mit Liebe, Respekt und Wertschätzung begegnen",
+              "Unterscheiden zwischen Unkenntnis, Missverständnissen und Ablehnung",
+              "Ablehnung EGWs nicht mit Ablehnung Gottes gleichsetzen",
+              "Beweggründe ergründen, anstatt vorschnell zu urteilen",
+              "Berücksichtigen, dass ein \"falscher Umgang\" mit den Schriften EGWs zur Ablehnung beiträgt",
+              "Ermutigen zur selbstständigen Auseinandersetzung mit ihren Schriften",
+              "Darauf vertrauen, dass der Heilige Geist zur Erkenntnis führt"
+            ]
+          }
+        }
       ]
+    }
+    //{
+    //  "number": 12,
+    //  "title": "Der Segen der prophetischen Rede",
+    //  "memoryVerse": "",
+    //  "description": "",
+    //  "startingQuestion": "",
+    //  "questions": [
+    //    {
+    //      "label": "",
+    //      "passages": [ "" ],
+    //      "parallelPassages": [ "" ],
+    //      "bibleReference": "",
+    //      "bibleText": "",
+    //      "bibleQuestion": [ "" ],
+    //      "applicationQuestion": [ "" ],
+    //      "addedQuestions": [ "" ],
+    //      "impulseAnswers": {
+    //        "b1": [],
+    //        "a1": [],
+    //        "z1": []
+    //      }
+    //    }
+    //  ]
+    //}    
+    //{
+    //  "number": 13,
+    //  "title": "Vorlage",
+    //  "memoryVerse": "",
+    //  "description": "",
+    //  "startingQuestion": "",
+    //  "questions": [
+    //    {
+    //      "label": "",
+    //      "passages": [ "" ],
+    //      "parallelPassages": [ "" ],     
+    //      "bibleQuestion": [ "" ],
+    //      "applicationQuestion": [ "" ],
+    //      "addedQuestions": [ "" ],
+    //      "impulseAnswers": {
+    //        "b1": [],
+    //        "a1": [],
+    //        "z1": []
+    //      }
+    //    }
+    //  ]
+    //}    
+  ]
     }
 //  ]
 //}
