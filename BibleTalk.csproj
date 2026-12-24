@@ -88,10 +88,7 @@
 
 
 	<!-- Nach erfolgreichem Android-Build die Nummer für den nächsten Build speichern. -->
-	<Target Name="IncrementBuildNumber" AfterTargets="Build"
-	        Condition="'$(DesignTimeBuild)' != 'true' And '$(TargetFramework)' == 'net10.0-android'">
-		<WriteLinesToFile File="$(BuildNumberFile)"
-		                  Lines="$([MSBuild]::Add($(ApplicationVersion), 1))"
-		                  Overwrite="true" />
+	<Target Name="IncrementBuildNumber" AfterTargets="Build" Condition="'$(DesignTimeBuild)' != 'true' And '$(TargetFramework)' == 'net10.0-android'">
+		<WriteLinesToFile File="$(BuildNumberFile)" Lines="$([MSBuild]::Add($(ApplicationVersion), 1))" Overwrite="true" />
 	</Target>
 </Project>
