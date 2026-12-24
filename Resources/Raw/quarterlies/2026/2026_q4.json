@@ -789,29 +789,115 @@
     {
       "number": 13,
       "title": "Der Segen der prophetischen Rede",
-      "memoryVerse": "„“ ()",
+      "memoryVerse": "„Denn alle Schrift, von Gott eingegeben, ist nütze zur Lehre, zur Zurechtweisung, zur Besserung, zur Erziehung in der Gerechtigkeit, dass der Mensch Gottes vollkommen sei, zu allem guten Werk geschickt.“ (2 Tim 3,16-17)",
       "description": "",
       "startingQuestion": "",
       "questions": [
         {
-          "label": "",
-          "passages": [ "" ],
-          "parallelPassages": [ "" ],
+          "label": "1 Korinther 2,2; Galater 6,14",
+          "passages": [ "1 Korinther 2,2", "Galater 6,14" ],
+          "parallelPassages": [ "1 Kor 1,18.23-24", "1 Kor 13,2", "1 Kor 14,3", "2 Kor 4,5", "Gal 2,19-20" ],
           "bibleReference": "",
           "bibleText": "",
-          "bibleQuestion": [ "" ],
-          "applicationQuestion": [ "" ],
+          "bibleQuestion": [ "Paulus schreibt an eine Gemeinde, die von Spaltungen und das Streben nach Ansehen geprägt ist. Warum wohl möchte Paulus allein Christus als den Gekreuzigten verkündigen und sich allein des Kreuzes rühmen?" ],
+          "applicationQuestion": [ "Wie können wir heute dafür sorgen, dass uns prophetische Botschaften näher zu Jesus führen und nicht lediglich unser Bibelwissen erweitern?" ],
           "addedQuestions": [ "" ],
           "impulseAnswers": {
-            "b1": [],
-            "a1": [],
+            "b1": [
+              "Das Kreuz ist das Zentrum des Erlösungsplans",
+              "Erlösung geschieht durch Gottes Gnade - nicht durch menschliche Leistung",
+              "Jesu Kreuz offenbart Gottes Liebe, Gerechtigkeit & Barmherzigkeit",
+              "Den Erlöser und die Erlösung im Fokus haben"
+            ],
+            "a1": [
+              "Beim Bibelstudium nach Christus und seinem Wirken fragen",
+              "Prophetische Botschaften auf das eigene Leben beziehen",
+              "Biblische Erkenntnisse im Alltag anwenden",
+              "Sich durch Gottes Wort korrigieren lassen",
+              "Traditionen und Überzeugungen hinterfragen"
+            ],
+            "z1": []
+          }
+        },
+        {
+          "label": "Lukas 24,27",
+          "passages": [ "Lukas 24,27" ],
+          "parallelPassages": [ "Lk 24,32.44-45", "Joh 5,39.46", "Apg 10,43", "1 Pt 1,10-12", "2 Pt 1,19" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Warum erklärt Jesus den Emmausjüngern zunächst die prophetischen Schriften, anstatt sich ihnen sofort als der Auferstandene zu erkennen zu geben?" ],
+          "applicationQuestion": [ "Wie können uns prophetische Botschaften helfen, mit Enttäuschungen und unverstandenen Ereignissen in unserem Leben umzugehen?" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [
+              "Sie sollen den Glauben auf Gottes Wort gründen - anstatt auf persönliche Erfahrungen",
+              "Sie sollten ihre falschen Vorstellungen durch das Wort Gottes korrigieren",
+              "Aufzeigen, dass Gott trotz Enttäuschung die Geschichte lenkt",
+              "Ein Glaubensfundament schaffen, welches Bestand hat auch nach Jesu Abwesenheit"
+            ],
+            "a1": [
+              "Die eigenen Erwartungen mit dem Wort Gottes abgleichen",
+              "Zwischen Gottes Verheißungen und persönlichen Vorstellungen unterscheiden",
+              "Auf Gottes Führung vertrauen - trotz Widrigkeiten",
+              "Nicht vorschnell enttäuscht auf Gottes Abwesenheit schließen",
+              "Offen bleiben für Gottes Korrektur"
+            ],
+            "z1": []
+          }
+        },
+        {
+          "label": "2 Timotheus 4,1-5",
+          "passages": [ "2 Timotheus 4,1-5" ],
+          "parallelPassages": [ "2 Tim 3,16-17", "Jes 30,9-11", "Jer 23,16-22", "Eph 4,15", "1 Thess 5,20-21" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Paulus befindet sich am Ende seines Lebens und bereit Timotheus auf seinen Dienst vor. Warum verbindet er in Vers 2 die Zurechtweisung und Ermahnung ausdrücklich mit Geduld und Lehre?" ],
+          "applicationQuestion": [ "Warum kann eine unbequeme prophetische Botschaft segensreicher sein als ein ermutigender Ratschlag?" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [
+              "Geistliche Veränderung benötigt Zeit und Geduld",
+              "Das Ziel göttlicher Korrektur ist Wiederherstellung - nicht Verurteilung",
+              "Menschen benötigen Orientierung - nicht nur Kritik",
+              "Darin wird Gottes Charakter widergespiegelt"
+            ],
+            "a1": [
+              "Sie macht geistliche Gefahren bewusst",
+              "Sie bewahrt vor Selbsttäuschung",
+              "Sie ermöglicht Umkehr & Wandel",
+              "Sie durchbricht festgefahrene Denkweisen"
+            ],
+            "z1": []
+          }
+        },
+        {
+          "label": "Jesaja 40,1-5",
+          "passages": [ "Jesaja 40,1-5" ],
+          "parallelPassages": [ "Jes 52,7-10", "Mal 3,1", "Lk 3,3-6", "1 Kor 14,3", "Off 14,6-7" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "Warum gehören Trost und der Aufruf zur Veränderung in der prophetischen Botschaft zusammen?" ],
+          "applicationQuestion": [ "Wie können wir heute dem HERRN einen Weg bereiten – in unserem Leben und im Leben unserer Mitmenschen?" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [
+              "Gottes Trost eröffnet die Möglichkeit zur Veränderung",
+              "Trost ohne Veränderung führt zu Selbsttäuschung",
+              "Geistliche Veränderung ist eine Antwort auf Gottes Liebe"
+            ],
+            "a1": [
+              "Stolz, Selbstgerechtigkeit & Gleichgültigkeit ablegen",
+              "Unversöhnlichkeit und zwischenmenschlichen Konflikte überwinden",
+              "Gottes Vergebung annehmen und weitergeben",
+              "Die Hoffnung auf die Wiederkunft Jesu vermitteln"
+            ],
             "z1": []
           }
         }
       ]
     }    
     //{
-    //  "number": 13,
+    //  "number": 99,
     //  "title": "Vorlage",
     //  "memoryVerse": "",
     //  "description": "",
