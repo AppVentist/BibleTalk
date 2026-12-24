@@ -1,7 +1,7 @@
 {
   "title": "Die Gabe der Prophetie",
   "period": "OKT | NOV | DEZ 2026",
-  "coverImage": "cover4.jpg",
+  "coverImage": "cover_26_4.jpg",
   "topics": [
     {
       "number": 1,
@@ -785,31 +785,31 @@
           }
         }
       ]
-    }
-    //{
-    //  "number": 12,
-    //  "title": "Der Segen der prophetischen Rede",
-    //  "memoryVerse": "",
-    //  "description": "",
-    //  "startingQuestion": "",
-    //  "questions": [
-    //    {
-    //      "label": "",
-    //      "passages": [ "" ],
-    //      "parallelPassages": [ "" ],
-    //      "bibleReference": "",
-    //      "bibleText": "",
-    //      "bibleQuestion": [ "" ],
-    //      "applicationQuestion": [ "" ],
-    //      "addedQuestions": [ "" ],
-    //      "impulseAnswers": {
-    //        "b1": [],
-    //        "a1": [],
-    //        "z1": []
-    //      }
-    //    }
-    //  ]
-    //}    
+    },
+    {
+      "number": 13,
+      "title": "Der Segen der prophetischen Rede",
+      "memoryVerse": "",
+      "description": "",
+      "startingQuestion": "",
+      "questions": [
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],
+          "bibleReference": "",
+          "bibleText": "",
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        }
+      ]
+    }    
     //{
     //  "number": 13,
     //  "title": "Vorlage",
@@ -833,6 +833,4 @@
     //  ]
     //}    
   ]
-    }
-//  ]
-//}
+}
