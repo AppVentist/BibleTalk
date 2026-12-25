@@ -24,29 +24,29 @@
           }
         }
       ]
+    },
+    {
+      "number": 2,
+      "title": "Daniel 2 und 7: Das Einmaleins der apokalyptischen Prophezeiungen",
+      "memoryVerse": "„“ ()",
+      "description": "",
+      "startingQuestion": "",
+      "questions": [
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        }
+      ]
     }
-    //{
-    //  "number": 2,
-    //  "title": "Daniel 2 und 7: Das Einmaleins der apokalyptischen Prophezeiungen",
-    //  "memoryVerse": "„“ ()",
-    //  "description": "",
-    //  "startingQuestion": "",
-    //  "questions": [
-    //    {
-    //      "label": "",
-    //      "passages": [ "" ],
-    //      "parallelPassages": [ "" ],
-    //      "bibleQuestion": [ "" ],
-    //      "applicationQuestion": [ "" ],
-    //      "addedQuestions": [ "" ],
-    //      "impulseAnswers": {
-    //        "b1": [],
-    //        "a1": [],
-    //        "z1": []
-    //      }
-    //    }
-    //  ]
-    //},
     //{
     //  "number": 3,
     //  "title": "Der Menschensohn und das letzte Gericht",
