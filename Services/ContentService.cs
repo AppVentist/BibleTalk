@@ -24,8 +24,9 @@ namespace BibleTalk.Services
     {
         // Hinweis: Das Repository muss PUBLIC sein, sonst liefert die URL 404
         // und die App faellt auf Cache bzw. mitgelieferte Dateien zurueck.
+        private const string ContentBranch = "2027";
         private const string RemoteBaseUrl =
-            "https://raw.githubusercontent.com/AppVentist/BibleTalk/master/Resources/Raw/";
+            "https://raw.githubusercontent.com/AppVentist/BibleTalk/" + ContentBranch + "/Resources/Raw/";
 
 
         private static readonly JsonSerializerOptions JsonOptions = new()
@@ -92,7 +93,7 @@ namespace BibleTalk.Services
         // relativePath z. B. "quarterlies/2026_q1.json"
         private async Task<T?> LoadFileAsync<T>(string relativePath) where T : class
         {
-            var cachePath = Path.Combine(FileSystem.AppDataDirectory, relativePath);
+            var cachePath = Path.Combine(FileSystem.AppDataDirectory, "content-cache", ContentBranch, relativePath);
 
             // 1. Versuch: aktuelle Inhalte von GitHub laden.
             // Ohne Netzverbindung wird der Versuch uebersprungen, statt in
