@@ -34,7 +34,7 @@
 		<ApplicationId>de.appventist.bibletalk</ApplicationId>
 
 		<!-- Versions -->
-		<ApplicationDisplayVersion>2.1.1</ApplicationDisplayVersion>
+		<ApplicationDisplayVersion>2.1.0</ApplicationDisplayVersion>
 		<BuildNumberFile>$(MSBuildProjectDirectory)/BuildNumber.txt</BuildNumberFile>
 		<ApplicationVersion>$([System.IO.File]::ReadAllText('$(BuildNumberFile)').Trim())</ApplicationVersion>
     <PackageVersion>$(ApplicationDisplayVersion)</PackageVersion>

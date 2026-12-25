@@ -6,14 +6,14 @@
     {
       "number": 1,
       "title": "Apokalyptische Prophezeiungen deuten",
-      "memoryVerse": "„“ ()",
+      "memoryVerse": "",
       "description": "",
       "startingQuestion": "",
       "questions": [
         {
           "label": "",
           "passages": [ "" ],
-          "parallelPassages": [ "" ],
+          "parallelPassages": [ "" ],          
           "bibleQuestion": [ "" ],
           "applicationQuestion": [ "" ],
           "addedQuestions": [ "" ],
@@ -28,14 +28,256 @@
     {
       "number": 2,
       "title": "Daniel 2 und 7: Das Einmaleins der apokalyptischen Prophezeiungen",
-      "memoryVerse": "„“ ()",
+      "memoryVerse": "",
       "description": "",
       "startingQuestion": "",
       "questions": [
         {
           "label": "",
           "passages": [ "" ],
-          "parallelPassages": [ "" ],
+          "parallelPassages": [ "" ],          
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Der Menschensohn und das letzte Gericht",
+      "memoryVerse": "",
+      "description": "",
+      "startingQuestion": "",
+      "questions": [
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],          
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Daniel 8: Der Fürst der himmlischen Heerscharen",
+      "memoryVerse": "",
+      "description": "",
+      "startingQuestion": "",
+      "questions": [
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],          
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Daniel 9: Das Kommen des Messias",
+      "memoryVerse": "",
+      "description": "",
+      "startingQuestion": "",
+      "questions": [
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],          
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Der eschatologische Versöhnungstag",
+      "memoryVerse": "",
+      "description": "",
+      "startingQuestion": "",
+      "questions": [
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],          
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Matthäus 24: Jesu Predigt über apokalyptishe Prophetie",
+      "memoryVerse": "",
+      "description": "",
+      "startingQuestion": "",
+      "questions": [
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],          
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Das Kind, die Gemeinde und der Drache: Offenbarung 12",
+      "memoryVerse": "",
+      "description": "",
+      "startingQuestion": "",
+      "questions": [
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],          
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Der Drache gegen die Übrigen: Teil 1",
+      "memoryVerse": "",
+      "description": "",
+      "startingQuestion": "",
+      "questions": [
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],          
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Der Drache gegen die Übrigen: Teil 2",
+      "memoryVerse": "",
+      "description": "",
+      "startingQuestion": "",
+      "questions": [
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],          
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Die dreifache Engelsbotschaft: Offenbarung 14,1-12",
+      "memoryVerse": "",
+      "description": "",
+      "startingQuestion": "",
+      "questions": [
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],          
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Der Höhepunkt der apokalyptischen Erwartung: Die selige Hoffnung",
+      "memoryVerse": "",
+      "description": "",
+      "startingQuestion": "",
+      "questions": [
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],          
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Vorbereitung auf die apokalyptische Vollendung",
+      "memoryVerse": "",
+      "description": "",
+      "startingQuestion": "",
+      "questions": [
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],          
           "bibleQuestion": [ "" ],
           "applicationQuestion": [ "" ],
           "addedQuestions": [ "" ],
@@ -48,250 +290,8 @@
       ]
     }
     //{
-    //  "number": 3,
-    //  "title": "Der Menschensohn und das letzte Gericht",
-    //  "memoryVerse": "„“ ()",
-    //  "description": "",
-    //  "startingQuestion": "",
-    //  "questions": [
-    //    {
-    //      "label": "",
-    //      "passages": [ "" ],
-    //      "parallelPassages": [ "" ],
-    //      "bibleQuestion": [ "" ],
-    //      "applicationQuestion": [ "" ],
-    //      "addedQuestions": [ "" ],
-    //      "impulseAnswers": {
-    //        "b1": [],
-    //        "a1": [],
-    //        "z1": []
-    //      }
-    //    }
-    //  ]
-    //},
-    //{
-    //  "number": 4,
-    //  "title": "Daniel 8: Der Fürst der himmlischen Heerscharen",
-    //  "memoryVerse": "„“ ()",
-    //  "description": "",
-    //  "startingQuestion": "",
-    //  "questions": [
-    //    {
-    //      "label": "",
-    //      "passages": [ "" ],
-    //      "parallelPassages": [ "" ],
-    //      "bibleQuestion": [ "" ],
-    //      "applicationQuestion": [ "" ],
-    //      "addedQuestions": [ "" ],
-    //      "impulseAnswers": {
-    //        "b1": [],
-    //        "a1": [],
-    //        "z1": []
-    //      }
-    //    }
-    //  ]
-    //},
-    //{
-    //  "number": 5,
-    //  "title": "Daniel 9: Das Kommen des Messias",
-    //  "memoryVerse": "„“ ()",
-    //  "description": "",
-    //  "startingQuestion": "",
-    //  "questions": [
-    //    {
-    //      "label": "",
-    //      "passages": [ "" ],
-    //      "parallelPassages": [ "" ],          
-    //      "bibleQuestion": [ "" ],
-    //      "applicationQuestion": [ "" ],
-    //      "addedQuestions": [ "" ],
-    //      "impulseAnswers": {
-    //        "b1": [],
-    //        "a1": [],
-    //        "z1": []
-    //      }
-    //    }
-    //  ]
-    //},
-    //{
-    //  "number": 6,
-    //  "title": "Der eschatologische Versöhnungstag",
-    //  "memoryVerse": "„“ ()",
-    //  "description": "",
-    //  "startingQuestion": "",
-    //  "questions": [
-    //    {
-    //      "label": "",
-    //      "passages": [ "" ],
-    //      "parallelPassages": [ "" ],          
-    //      "bibleQuestion": [ "" ],
-    //      "applicationQuestion": [ "" ],
-    //      "addedQuestions": [ "" ],
-    //      "impulseAnswers": {
-    //        "b1": [],
-    //        "a1": [],
-    //        "z1": []
-    //      }
-    //    }
-    //  ]
-    //},
-    //{
-    //  "number": 7,
-    //  "title": "Matthäus 24: Jesu Predigt über apokalyptishe Prophetie",
-    //  "memoryVerse": "„“ ()",
-    //  "description": "",
-    //  "startingQuestion": "",
-    //  "questions": [
-    //    {
-    //      "label": "",
-    //      "passages": [ "" ],
-    //      "parallelPassages": [ "" ],
-    //      "bibleQuestion": [ "" ],
-    //      "applicationQuestion": [ "" ],
-    //      "addedQuestions": [ "" ],
-    //      "impulseAnswers": {
-    //        "b1": [],
-    //        "a1": [],
-    //        "z1": []
-    //      }
-    //    }
-    //  ]
-    //},
-    //{
-    //  "number": 8,
-    //  "title": "Das Kind, die Gemeinde und der Drache: Offenbarung 12",
-    //  "memoryVerse": "„“ ()",
-    //  "description": "",
-    //  "startingQuestion": "",
-    //  "questions": [
-    //    {
-    //      "label": "",
-    //      "passages": [ "" ],
-    //      "parallelPassages": [ "" ],          
-    //      "bibleQuestion": [ "" ],
-    //      "applicationQuestion": [ "" ],
-    //      "addedQuestions": [ "" ],
-    //      "impulseAnswers": {
-    //        "b1": [],
-    //        "a1": [],
-    //        "z1": []
-    //      }
-    //    }
-    //  ]
-    //},
-    //{
-    //  "number": 9,
-    //  "title": "Der Drache gegen die Übrigen: Teil 1",
-    //  "memoryVerse": "„“ ()",
-    //  "description": "",
-    //  "startingQuestion": "",
-    //  "questions": [
-    //    {
-    //      "label": "",
-    //      "passages": [ "" ],
-    //      "parallelPassages": [ "" ],          
-    //      "bibleQuestion": [ "" ],
-    //      "applicationQuestion": [ "" ],
-    //      "addedQuestions": [ "" ],
-    //      "impulseAnswers": {
-    //        "b1": [],
-    //        "a1": [],
-    //        "z1": []
-    //      }
-    //    }
-    //  ]
-    //},
-    //{
-    //  "number": 10,
-    //  "title": "Der Drache gegen die Übrigen: Teil 2",
-    //  "memoryVerse": "„“ ()",
-    //  "description": "",
-    //  "startingQuestion": "",
-    //  "questions": [
-    //    {
-    //      "label": "",
-    //      "passages": [ "" ],
-    //      "parallelPassages": [ "" ],          
-    //      "bibleQuestion": [ "" ],
-    //      "applicationQuestion": [ "" ],
-    //      "addedQuestions": [ "" ],
-    //      "impulseAnswers": {
-    //        "b1": [],
-    //        "a1": [],
-    //        "z1": []
-    //      }
-    //    }
-    //  ]
-    //},
-    //{
-    //  "number": 11,
-    //  "title": "Die dreifache Engelsbotschaft: Offenbarung 14,1-12",
-    //  "memoryVerse": "„“ ()",
-    //  "description": "",
-    //  "startingQuestion": "",
-    //  "questions": [
-    //    {
-    //      "label": "",
-    //      "passages": [ "" ],
-    //      "parallelPassages": [ "" ],          
-    //      "bibleQuestion": [ "" ],
-    //      "applicationQuestion": [ "" ],
-    //      "addedQuestions": [ "" ],
-    //      "impulseAnswers": {
-    //        "b1": [],
-    //        "a1": [],
-    //        "z1": []
-    //      }
-    //    }
-    //  ]
-    //},
-    //{
     //  "number": 12,
-    //  "title": "Der Höhepunkt der apokalyptischen Erwartung: Die selige Hoffnung",
-    //  "memoryVerse": "„“ ()",
-    //  "description": "",
-    //  "startingQuestion": "",
-    //  "questions": [
-    //    {
-    //      "label": "",
-    //      "passages": [ "" ],
-    //      "parallelPassages": [ "" ],          
-    //      "bibleQuestion": [ "" ],
-    //      "applicationQuestion": [ "" ],
-    //      "addedQuestions": [ "" ],
-    //      "impulseAnswers": {
-    //        "b1": [],
-    //        "a1": [],
-    //        "z1": []
-    //      }
-    //    }
-    //  ]
-    //},
-    //{
-    //  "number": 13,
-    //  "title": "Vorbereitung auf die apokalyptische Vollendung",
-    //  "memoryVerse": "„“ ()",
-    //  "description": "",
-    //  "startingQuestion": "",
-    //  "questions": [
-    //    {
-    //      "label": "",
-    //      "passages": [ "" ],
-    //      "parallelPassages": [ "" ],          
-    //      "bibleQuestion": [ "" ],
-    //      "applicationQuestion": [ "" ],
-    //      "addedQuestions": [ "" ],
-    //      "impulseAnswers": {
-    //        "b1": [],
-    //        "a1": [],
-    //        "z1": []
-    //      }
-    //    }
-    //  ]
-    //}
-    //{
-    //  "number": 99,
-    //  "title": "Vorlage",
+    //  "title": "Der Segen der prophetischen Rede",
     //  "memoryVerse": "",
     //  "description": "",
     //  "startingQuestion": "",
