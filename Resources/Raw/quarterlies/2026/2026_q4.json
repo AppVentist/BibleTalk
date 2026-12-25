@@ -790,8 +790,8 @@
       "number": 13,
       "title": "Der Segen der prophetischen Rede",
       "memoryVerse": "„Denn alle Schrift, von Gott eingegeben, ist nütze zur Lehre, zur Zurechtweisung, zur Besserung, zur Erziehung in der Gerechtigkeit, dass der Mensch Gottes vollkommen sei, zu allem guten Werk geschickt.“ (2 Tim 3,16-17)",
-      "description": "",
-      "startingQuestion": "",
+      "description": "Gott hat zu uns durch seine Propheten gesprochen. Die Frage ist, sind wir bereit, sie anzunehmen?",
+      "startingQuestion": "Welcher Ratschalg hat dein Leben nachhaltig verändert?",
       "questions": [
         {
           "label": "1 Korinther 2,2; Galater 6,14",
@@ -799,7 +799,7 @@
           "parallelPassages": [ "1 Kor 1,18.23-24", "1 Kor 13,2", "1 Kor 14,3", "2 Kor 4,5", "Gal 2,19-20" ],
           "bibleReference": "",
           "bibleText": "",
-          "bibleQuestion": [ "Paulus schreibt an eine Gemeinde, die von Spaltungen und das Streben nach Ansehen geprägt ist. Warum wohl möchte Paulus allein Christus als den Gekreuzigten verkündigen und sich allein des Kreuzes rühmen?" ],
+          "bibleQuestion": [ "Paulus schreibt an eine Gemeinde, die von Spaltungen und das Streben nach Ansehen geprägt ist. Warum wohl möchte Paulus allein Christus als den Gekreuzigten verkündigen und sich des Kreuzes rühmen?" ],
           "applicationQuestion": [ "Wie können wir heute dafür sorgen, dass uns prophetische Botschaften näher zu Jesus führen und nicht lediglich unser Bibelwissen erweitern?" ],
           "addedQuestions": [ "" ],
           "impulseAnswers": {
@@ -895,9 +895,9 @@
           }
         }
       ]
-    }    
+    }
     //{
-    //  "number": 99,
+    //  "number": 13,
     //  "title": "Vorlage",
     //  "memoryVerse": "",
     //  "description": "",
