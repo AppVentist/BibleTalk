@@ -6,17 +6,17 @@
     {
       "number": 1,
       "title": "Apokalyptische Prophezeiungen deuten",
-      "memoryVerse": "",
-      "description": "",
-      "startingQuestion": "",
+      "memoryVerse": "TestVers",
+      "description": "Testbeschreibung",
+      "startingQuestion": "TestFrage",
       "questions": [
         {
-          "label": "",
-          "passages": [ "" ],
+          "label": "Genesis 1,1",
+          "passages": [ "genesis 1,1" ],
           "parallelPassages": [ "" ],          
-          "bibleQuestion": [ "" ],
-          "applicationQuestion": [ "" ],
-          "addedQuestions": [ "" ],
+          "bibleQuestion": [ "Test1" ],
+          "applicationQuestion": [ "Test2" ],
+          "addedQuestions": [ "Test3" ],
           "impulseAnswers": {
             "b1": [],
             "a1": [],
