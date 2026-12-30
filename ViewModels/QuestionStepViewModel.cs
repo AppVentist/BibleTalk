@@ -27,7 +27,10 @@ namespace BibleTalk.ViewModels
             string? noteKey = null,
             string? notePrompt = null,
             bool showNote = false)
-            : base(bibleText, passages, notes, noteKey, notePrompt, showNote)
+            : base(
+                  bibleText, passages, notes, noteKey,
+                  kind == QuestionKind.Conclusion ? "Wofür möchtest du danken und bitten?" : notePrompt, 
+                  showNote)
         {
             Number = number;
             SectionNumber = sectionNumber;
