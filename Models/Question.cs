@@ -36,7 +36,11 @@ namespace BibleTalk.Models
         // Beliebig viele Zusatzfragen
         public List<string>? AddedQuestions { get; init; }
 
-        // Stichworte pro Frage im Block, z. B. b1, a1 oder z1.
+        [JsonPropertyName("conclusionQuestion")]
+        [JsonConverter(typeof(StringOrArrayConverter))]
+        public List<string> ConclusionQuestion { get; init; } = [];
+
+        // Stichworte pro Frage im Block, z. B. b1, a1, z1 oder c1.
         public Dictionary<string, List<string>?>? ImpulseAnswers { get; init; }
 
         // Theologische Kernaussagen pro Frage mit denselben Schlüsseln.
