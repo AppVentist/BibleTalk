@@ -29,7 +29,7 @@ namespace BibleTalk.ViewModels
             bool showNote = false)
             : base(
                   bibleText, passages, notes, noteKey,
-                  kind == QuestionKind.Conclusion ? "Wofür möchtest du danken und bitten?" : notePrompt, 
+                  kind == QuestionKind.Conclusion ? "Wofür möchtest du danken und bitten?" : notePrompt,
                   showNote)
         {
             Number = number;
@@ -105,10 +105,18 @@ namespace BibleTalk.ViewModels
             _ => Color.FromArgb("#2E5797")
         };
 
-        // Die Blocküberschrift enthält meist schon die Bibelstelle.
-        // Nur wenn ein eigenes bibleReference-Feld gefüllt ist, hat es Vorrang.
-        public string ReferenceDisplay =>
-            string.IsNullOrWhiteSpace(BibleReference) ? SectionLabel : BibleReference!;
+        public string ReferenceDisplay => Kind switch
+        {
+            QuestionKind.Conclusion => "Dank & Fürbitte",
+            _ when string.IsNullOrWhiteSpace(BibleReference) => SectionLabel,
+            _ => BibleReference!
+        };
+        //public bool ShowsBibleReference => Kind != QuestionKind.Conclusion;
+
+        //// Die Blocküberschrift enthält meist schon die Bibelstelle.
+        //// Nur wenn ein eigenes bibleReference-Feld gefüllt ist, hat es Vorrang.
+        //public string ReferenceDisplay =>
+        //    string.IsNullOrWhiteSpace(BibleReference) ? SectionLabel : BibleReference!;
 
         // Kurzform des Fragentyps - Bestandteil des Notiz-Schlüssels
         public static string KindKey(QuestionKind kind) => kind switch

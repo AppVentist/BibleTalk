@@ -79,7 +79,7 @@
                                    TextColor="{AppThemeBinding Light={StaticResource LightTextSecondary}, Dark={StaticResource DarkTextSecondary}}"/>
 
                             <!-- Bibelstelle des Abschnitts -->
-                            <Label Text="{Binding ReferenceDisplay}"
+                            <Label Text="{Binding ReferenceDisplay}"                                   
                                    FontSize="15"
                                    FontAttributes="Bold"
                                    TextColor="{Binding KindColor}"
