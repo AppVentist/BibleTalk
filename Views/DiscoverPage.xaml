@@ -12,7 +12,7 @@
                    TextColor="{AppThemeBinding Light={StaticResource LightTextSecondary}, Dark={StaticResource DarkTextSecondary}}" />
         </VerticalStackLayout>
         <SearchBar Grid.Row="1" Placeholder="Thema oder Bibelstelle suchen" Text="{Binding SearchText}" />
-        <CollectionView Grid.Row="2" ItemsSource="{Binding Items}" SelectionMode="None" EmptyView="{Binding EmptyMessage}">
+        <CollectionView Grid.Row="2" ItemsSource="{Binding Items}" SelectionMode="None" EmptyView="Keine passenden Themen gefunden.">
             <CollectionView.ItemsLayout>
                 <LinearItemsLayout Orientation="Vertical" ItemSpacing="8" />
             </CollectionView.ItemsLayout>

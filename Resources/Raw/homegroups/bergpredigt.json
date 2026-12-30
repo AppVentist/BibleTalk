@@ -1,0 +1,23 @@
+{
+  "title": "Bergpredigt",
+  "period": "1 Beispielthema",
+  "coverImage": "cover_evangelien.png",
+  "topics": [
+    {
+      "number": 1,
+      "title": "Wo ist mein Schatz?",
+      "description": "Beispielthema zu Jesu Worten über Schätze und Prioritäten.",
+      "startingQuestion": "Wofür nimmst du dir auch in einer vollen Woche Zeit?",
+      "questions": [
+        {
+          "id": "treasures_discuss",
+          "label": "Schätze und Prioritäten",
+          "bibleReference": "Matthäus 6,19–24",
+          "passages": ["Mt 6,19-24"],
+          "bibleQuestion": ["Welche Schätze stellt Jesus einander gegenüber?", "Wie hängen Schätze und Herz im Text zusammen?"],
+          "applicationQuestion": ["Woran merkst du im Alltag, was dir wirklich wichtig ist?"]
+        }
+      ]
+    }
+  ]
+}

@@ -23,9 +23,9 @@ public partial class DiscoverViewModel : ObservableObject, IQueryAttributable
     private string _category = "";
 
     public string Heading => !string.IsNullOrWhiteSpace(SearchText) ? "Suchergebnisse"
-        : _category.Length > 0 ? _category : "Themen suchen";
+        : _category.Length > 0 ? _category : "Themen durchsuchen aus";
     public string Introduction => !string.IsNullOrWhiteSpace(SearchText)
-        ? "Ergebnisse aus allen drei Themenbereichen"
+        ? _category.Length > 0 ? $"Ergebnisse für {_category}" : "Ergebnisse aus allen drei Themenbereichen"
         : _category switch
         {
             Alltag => "Was beschäftigt mich gerade?",
@@ -34,17 +34,12 @@ public partial class DiscoverViewModel : ObservableObject, IQueryAttributable
             _ => "Alltag, Glaube und Bibel"
         };
 
-    public string EmptyMessage => _category.Length == 0 && string.IsNullOrWhiteSpace(SearchText)
-        ? "Gib ein Thema oder eine Bibelstelle ein."
-        : "Keine passenden Themen gefunden.";
-
     partial void OnSearchTextChanged(string value) => RefreshResults();
 
     private void RefreshResults()
     {
         OnPropertyChanged(nameof(Heading));
         OnPropertyChanged(nameof(Introduction));
-        OnPropertyChanged(nameof(EmptyMessage));
         Filter();
     }
 
@@ -52,7 +47,7 @@ public partial class DiscoverViewModel : ObservableObject, IQueryAttributable
     {
         if (!query.TryGetValue("SeriesList", out var value) || value is not Series[] series) return;
         query.TryGetValue("Category", out var category);
-        _category = category is Alltag or Glaube or Bibel ? (string)category : "";
+        _category = GetCategory(category as string);
         _all.Clear();
         foreach (var entry in series)
             foreach (var topic in entry.Topics.Where(t => t.HasContent))
@@ -66,30 +61,42 @@ public partial class DiscoverViewModel : ObservableObject, IQueryAttributable
     private void Filter()
     {
         Items.Clear();
+        var topics = _category.Length == 0
+            ? _all
+            : _all.Where(item => GetCategory(item.Category) == _category);
         var search = Normalize(SearchText?.Trim() ?? "");
-        if (search.Length > 0)
+        if (search.Length > 0 || _category.Length == 0)
         {
-            foreach (var item in _all.Where(item => Matches(item, search)))
+            foreach (var item in topics.Where(item => search.Length == 0 || Matches(item, search)))
                 Items.Add(new(item.Title, item.Details, "", item.ReadCommand));
+            return;
         }
-        else if (_category.Length > 0)
+
+        var showSeries = _category == Bibel;
+        if (showSeries)
         {
-            var topics = _all.Where(item => item.Category == _category);
-            var showSeries = _category == Bibel;
-            foreach (var series in topics.Where(item => showSeries && item.Series.Kind == SeriesKind.Homegroup)
+            foreach (var series in topics.Where(item => item.Series.Kind == SeriesKind.Homegroup)
                          .Select(item => item.Series).Distinct())
             {
                 var entry = new SeriesItemViewModel(series);
                 Items.Add(new(entry.Title, entry.Subtitle ?? "", entry.CoverImage, entry.OpenCommand));
             }
+        }
 
-            foreach (var item in topics.Where(item => !showSeries || item.Series.Kind != SeriesKind.Homegroup))
-            {
-                var subtitle = _category == Glaube ? "" : item.Topic.Description ?? item.Details;
-                Items.Add(new(item.Title, subtitle, "", item.ReadCommand));
-            }
+        foreach (var item in topics.Where(item => !showSeries || item.Series.Kind != SeriesKind.Homegroup))
+        {
+            var subtitle = _category == Glaube ? "" : item.Topic.Description ?? item.Details;
+            Items.Add(new(item.Title, subtitle, "", item.ReadCommand));
         }
     }
+
+    private static string GetCategory(string? category) => category switch
+    {
+        Alltag => Alltag,
+        Glaube or "Glaubensfragen" => Glaube,
+        Bibel or "Bibel entdecken" => Bibel,
+        _ => ""
+    };
 
     private static bool Matches(ConversationItemViewModel item, string search)
     {

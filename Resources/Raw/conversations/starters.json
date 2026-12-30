@@ -1,5 +1,5 @@
 {
- "title":"Ein Abend, ein Thema", "period":"3 Gespräche", "coverImage":"cover_evangelien.png",
+ "title":"Ein Abend, ein Thema", "period":"4 Gespräche", "coverImage":"cover_evangelien.png",
  "topics":[
   {
    "number":1,"title":"Wenn Sorgen den Alltag bestimmen","category":"Alltag","conversationReference":"Matthäus 6,25–34","durationMinutes":30,
@@ -29,6 +29,14 @@
     {"id":"courage_observe","label":"Den Text entdecken","passages":["Jos 1,1-9"],"bibleQuestion":["Vor welcher Aufgabe steht Josua?","Welche Zusagen und Aufforderungen wiederholen sich?"],"notePrompt":"Eine Entdeckung im Text"},
     {"id":"courage_understand","label":"Mut und Orientierung","passages":["Jos 1,1-9"],"bibleQuestion":["Worauf gründet Josuas Mut?","Welche Rolle spielt Gottes Weisung in den Versen 7 und 8?"],"applicationQuestion":["Was lässt sich aus diesem Text für unser Leben lernen, und was gehört zu Josuas besonderem Auftrag?"],"notePrompt":"Was gibt mir Orientierung?"},
     {"id":"courage_apply","label":"Mein nächster Schritt","applicationQuestion":["Welcher nächste Schritt liegt gerade vor dir?","Wie kannst du dafür beten, Orientierung suchen und Unterstützung annehmen?"],"notePrompt":"Mein nächster Schritt bis zum nächsten Treffen"}
+   ]
+  },
+  {
+   "number":4,"title":"Was bedeutet Beten?","category":"Glaubensfragen","conversationReference":"Matthäus 6,9–13","durationMinutes":20,
+   "description":"Beispielthema zum Vaterunser. Sprecht darüber, was Jesus seine Jünger über das Beten lehrt.",
+   "startingQuestion":"Was fällt dir leicht oder schwer, wenn du betest?",
+   "questions":[
+    {"id":"prayer_discuss","label":"Das Vaterunser","passages":["Mt 6,9–13"],"bibleQuestion":["Welche Bitten lehrt Jesus? Was fällt euch an ihrer Reihenfolge auf?"],"applicationQuestion":["Welche Bitte passt gerade zu eurem Alltag?"]}
    ]
   }
  ]
