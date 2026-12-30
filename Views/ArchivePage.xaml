@@ -24,7 +24,12 @@
                             <TapGestureRecognizer Command="{Binding OpenCommand}" />
                         </Border.GestureRecognizers>
                         <Grid ColumnDefinitions="48,*,44" ColumnSpacing="12">
-                            <Image Source="{Binding CoverImage}" HeightRequest="64" Aspect="AspectFit" />
+                            <Border Grid.Column="0" WidthRequest="48" HeightRequest="64" Padding="0" StrokeThickness="0">
+                                <Border.StrokeShape>
+                                    <RoundRectangle CornerRadius="4" />
+                                </Border.StrokeShape> 
+                                <Image Source="{Binding CoverImage}" Aspect="AspectFill" />
+                            </Border>                            
                             <VerticalStackLayout Grid.Column="1" VerticalOptions="Center" Spacing="4">
                                 <Label Text="{Binding Title}" FontSize="16" FontAttributes="Bold" />
                                 <Label Text="{Binding Subtitle}" FontSize="12"

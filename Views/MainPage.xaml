@@ -95,7 +95,7 @@
                             <Label Text="▤" FontSize="20" VerticalOptions="Center" AutomationProperties.IsInAccessibleTree="False" />
                             <VerticalStackLayout Grid.Column="1" Spacing="2" VerticalOptions="Center" Margin="0,6">
                                 <Label Text="Bibel" FontSize="16" FontAttributes="Bold" />
-                                <Label Text="Welchen Bibeltext möchte ich kennenlernen?" FontSize="13"
+                                <Label Text="Welchen Bibeltext möchte ich studieren?" FontSize="13"
                                        TextColor="{AppThemeBinding Light={StaticResource LightTextSecondary}, Dark={StaticResource DarkTextSecondary}}" />
                             </VerticalStackLayout>
                             <Button Grid.Column="2" Text="›" Command="{Binding DiscoverCommand}" CommandParameter="Bibel entdecken"
@@ -111,7 +111,7 @@
                 </VerticalStackLayout>
                 <VerticalStackLayout>
                     <Label Text="developed by AppVentist." HorizontalTextAlignment="Center" TextColor="{AppThemeBinding Light={StaticResource LightTextSecondary}, Dark={StaticResource DarkTextSecondary}}"/>
-                    <Label Text="recomended by bw.adventisten.de" HorizontalTextAlignment="Center" TextColor="{AppThemeBinding Light={StaticResource LightTextSecondary}, Dark={StaticResource DarkTextSecondary}}"/>
+                    <Label Text="recomended by STA BW" HorizontalTextAlignment="Center" TextColor="{AppThemeBinding Light={StaticResource LightTextSecondary}, Dark={StaticResource DarkTextSecondary}}"/>
                 </VerticalStackLayout>
             </VerticalStackLayout>
         </ScrollView>

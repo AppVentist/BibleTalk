@@ -196,6 +196,10 @@ namespace BibleTalk.ViewModels
                             ImpulseAnswers = question.ImpulseAnswers?.GetValueOrDefault(questionKey)
                                 ?.Where(answer => !string.IsNullOrWhiteSpace(answer))
                                 .Select(answer => answer.Trim())
+                                .ToArray() ?? [],
+                            TheologicalKeyPoints = question.TheologicalKeyPoints?.GetValueOrDefault(questionKey)
+                                ?.Where(point => !string.IsNullOrWhiteSpace(point))
+                                .Select(point => point.Trim())
                                 .ToArray() ?? []
                         });
                         firstInSection = false;

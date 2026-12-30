@@ -51,13 +51,23 @@ namespace BibleTalk.ViewModels
 
         public IReadOnlyList<string> ImpulseAnswers { get; init; } = [];
         public bool HasImpulseAnswers => ImpulseAnswers.Count > 0;
-        public Color ImpulseAnswersTextColor => Kind == QuestionKind.Application ? Colors.Black : Colors.White;
+        public Color QuestionCardTextColor => Kind == QuestionKind.Application ? Colors.Black : Colors.White;
 
         [ObservableProperty]
         private bool isImpulseAnswersExpanded;
 
         [RelayCommand]
         private void ToggleImpulseAnswers() => IsImpulseAnswersExpanded = !IsImpulseAnswersExpanded;
+
+        public IReadOnlyList<string> TheologicalKeyPoints { get; init; } = [];
+        public bool HasTheologicalKeyPoints => TheologicalKeyPoints.Count > 0;
+
+        [ObservableProperty]
+        private bool isTheologicalKeyPointsExpanded;
+
+        [RelayCommand]
+        private void ToggleTheologicalKeyPoints() =>
+            IsTheologicalKeyPointsExpanded = !IsTheologicalKeyPointsExpanded;
 
         public IReadOnlyList<string> ParallelReferences { get; init; } = [];
 
