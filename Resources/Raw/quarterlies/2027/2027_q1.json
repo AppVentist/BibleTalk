@@ -23,17 +23,8 @@
           "addedQuestions": [
             "Die Bibel beschreibt erfüllte Prophezeiungen, die hinter uns liegen. Was bewirken jedoch die noch uns bevorstehenden Prophezeiungen in deinem Glaubensleben?"
           ],
-          "theologicalKeyPoints": {
-            "b1": [
-              "Das Ziel prophetischer Auslegung besteht nicht allein darin, geschichtliche Ereignisse zu identifizieren, sondern Gottes Zuverlässigkeit zu erkennen und in zukünftige Verheißugen zu vertrauen!"
-            ],
-            "a1": [
-              ""
-            ],
-            "z1": [
-              ""
-            ]
-          },
+          "conclusionQuestion": "Was ist dir heute bewußt geworden? Wofür möchtest du bitten und danken?",
+          "theologicalKeyPoints": {},
           "impulseAnswers": {
             "b1": [
               "Bibel legt sich selber aus",
@@ -69,6 +60,7 @@
             ""
           ],
           "addedQuestions": [ "" ],
+          "conclusionQuestion": "",
           "theologicalKeyPoints": {},
           "impulseAnswers": {
             "b1": [],
@@ -83,6 +75,7 @@
           "bibleQuestion": [ "" ],
           "applicationQuestion": [ "" ],
           "addedQuestions": [ "" ],
+          "conclusionQuestion": "",
           "theologicalKeyPoints": {},
           "impulseAnswers": {
             "b1": [],
@@ -106,6 +99,7 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
     //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
@@ -129,6 +123,7 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
     //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
@@ -152,6 +147,7 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
     //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
@@ -175,6 +171,7 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
     //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
@@ -198,6 +195,7 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
     //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
@@ -221,6 +219,7 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
     //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
@@ -244,6 +243,7 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
     //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
@@ -267,6 +267,7 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
     //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
@@ -290,6 +291,7 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
     //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
@@ -313,6 +315,7 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
     //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
@@ -336,6 +339,7 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
     //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
@@ -359,6 +363,7 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
     //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
@@ -382,6 +387,7 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
     //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
