@@ -146,6 +146,7 @@
                             </VerticalStackLayout>
 
                             <controls:ImpulseAnswersCard Margin="0,16,0,0"/>
+                            <controls:TheologicalKeyPointsCard Margin="0,12,0,0"/>
 
                             <!-- Bibeltext-Karte: liegt in
                                  Views/Controls/BibleTextCard.xaml -->

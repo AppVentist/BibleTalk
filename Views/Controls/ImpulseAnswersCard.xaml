@@ -17,11 +17,11 @@
                 <Label Text="Mögliche Antworten"
                        FontSize="13"
                        FontAttributes="Bold"
-                       TextColor="{Binding ImpulseAnswersTextColor}"/>
+                       TextColor="{Binding QuestionCardTextColor}"/>
                 <Label Grid.Column="1"
                        Text="&#x25B8;"                       
                        FontSize="16"
-                       TextColor="{Binding ImpulseAnswersTextColor}">
+                       TextColor="{Binding QuestionCardTextColor}">
                     <Label.Triggers>
                         <DataTrigger TargetType="Label"
                                      Binding="{Binding IsImpulseAnswersExpanded}"
@@ -41,7 +41,7 @@
                                 <Style TargetType="Label">
                                     <Setter Property="FontSize" Value="15"/>
                                     <Setter Property="TextColor"
-                                            Value="{Binding ImpulseAnswersTextColor, Source={RelativeSource AncestorType={x:Type vm:QuestionStepViewModel}}, x:DataType=vm:QuestionStepViewModel}"/>
+                                            Value="{Binding QuestionCardTextColor, Source={RelativeSource AncestorType={x:Type vm:QuestionStepViewModel}}, x:DataType=vm:QuestionStepViewModel}"/>
                                 </Style>
                             </Grid.Resources>
                             <Label Text="•"/>

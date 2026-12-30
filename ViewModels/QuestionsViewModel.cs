@@ -124,7 +124,7 @@ namespace BibleTalk.ViewModels
         }
 
         // Blöcke aus der JSON in einzelne Schritte auflösen.
-        // Reihenfolge je Block: Gesprächsfragen, Anwendungsfragen, Zusatzfragen.
+        // Reihenfolge je Block: Gesprächs-, Anwendungs-, Zusatz- und Abschlussfragen.
         private void BuildSteps(Topic topicValue)
         {
             Steps.Clear();
@@ -196,6 +196,10 @@ namespace BibleTalk.ViewModels
                             ImpulseAnswers = question.ImpulseAnswers?.GetValueOrDefault(questionKey)
                                 ?.Where(answer => !string.IsNullOrWhiteSpace(answer))
                                 .Select(answer => answer.Trim())
+                                .ToArray() ?? [],
+                            TheologicalKeyPoints = question.TheologicalKeyPoints?.GetValueOrDefault(questionKey)
+                                ?.Where(point => !string.IsNullOrWhiteSpace(point))
+                                .Select(point => point.Trim())
                                 .ToArray() ?? []
                         });
                         firstInSection = false;
@@ -205,6 +209,7 @@ namespace BibleTalk.ViewModels
                 Add(question.BibleQuestion, QuestionKind.Bible);
                 Add(question.ApplicationQuestion, QuestionKind.Application);
                 Add(question.AddedQuestions, QuestionKind.Added);
+                Add(question.ConclusionQuestion, QuestionKind.Conclusion);
             }
 
             CurrentIndex = 0;

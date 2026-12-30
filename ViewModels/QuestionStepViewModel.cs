@@ -7,7 +7,7 @@ namespace BibleTalk.ViewModels
 {
     // Eine EINZELNE Frage im Fokus-Modus.
     // Die JSON gruppiert Fragen in Blöcken (ein Block = ein Bibelabschnitt mit
-    // mehreren Gesprächs-, Anwendungs- und Zusatzfragen). Für den Fokus-Modus
+    // mehreren Fragen unterschiedlicher Typen). Für den Fokus-Modus
     // wird diese Struktur flachgeklopft: jede Frage wird ein eigener Schritt,
     // trägt aber den Kontext ihres Blocks (Abschnitt, Bibelstelle, Text) mit.
     //
@@ -37,8 +37,7 @@ namespace BibleTalk.ViewModels
             Text = text;
         }
 
-        // Fortlaufende Nummer über ALLE Fragen des Themas hinweg -
-        // unabhängig davon, ob Gesprächs-, Anwendungs- oder Zusatzfrage.
+        // Fortlaufende Nummer über alle Fragen des Themas hinweg.
         public int Number { get; }
 
         public int SectionNumber { get; }
@@ -51,13 +50,23 @@ namespace BibleTalk.ViewModels
 
         public IReadOnlyList<string> ImpulseAnswers { get; init; } = [];
         public bool HasImpulseAnswers => ImpulseAnswers.Count > 0;
-        public Color ImpulseAnswersTextColor => Kind == QuestionKind.Application ? Colors.Black : Colors.White;
+        public Color QuestionCardTextColor => Kind == QuestionKind.Application ? Colors.Black : Colors.White;
 
         [ObservableProperty]
         private bool isImpulseAnswersExpanded;
 
         [RelayCommand]
         private void ToggleImpulseAnswers() => IsImpulseAnswersExpanded = !IsImpulseAnswersExpanded;
+
+        public IReadOnlyList<string> TheologicalKeyPoints { get; init; } = [];
+        public bool HasTheologicalKeyPoints => TheologicalKeyPoints.Count > 0;
+
+        [ObservableProperty]
+        private bool isTheologicalKeyPointsExpanded;
+
+        [RelayCommand]
+        private void ToggleTheologicalKeyPoints() =>
+            IsTheologicalKeyPointsExpanded = !IsTheologicalKeyPointsExpanded;
 
         public IReadOnlyList<string> ParallelReferences { get; init; } = [];
 
@@ -80,15 +89,16 @@ namespace BibleTalk.ViewModels
         {
             QuestionKind.Application => "Anwendungsfrage",
             QuestionKind.Added => "Zusatzfrage",
+            QuestionKind.Conclusion => "Abschlussfrage",
             _ => "Gesprächsfrage"
         };
 
-        // Farbcode je Fragentyp - blau für Gespräch, orange für Anwendung,
-        // grau für Zusatzfragen. So bleibt die Seite ruhig, aber unterscheidbar.
+        // Farbcode je Fragentyp
         public Color KindColor => Kind switch
         {
             QuestionKind.Application => Color.FromArgb("#D97706"),
             QuestionKind.Added => Color.FromArgb("#6E6E6E"),
+            QuestionKind.Conclusion => Color.FromArgb("#2E654B"),
             _ => Color.FromArgb("#2E5797")
         };
 
@@ -102,6 +112,7 @@ namespace BibleTalk.ViewModels
         {
             QuestionKind.Application => "a",
             QuestionKind.Added => "z",
+            QuestionKind.Conclusion => "c",
             _ => "b"
         };
     }
@@ -110,6 +121,7 @@ namespace BibleTalk.ViewModels
     {
         Bible,
         Application,
-        Added
+        Added,
+        Conclusion
     }
 }

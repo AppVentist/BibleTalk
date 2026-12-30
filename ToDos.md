@@ -1,5 +1,6 @@
 # BibleTalk – ToDos
 
+- Abschnitt # - Abschluss = c#: 'conclusion' = JSON: 'conclusion' "Was ist dir heute bewußt geworden? Wofür möchtest du bitten und danken?"
 - Notificationfenster > Updateinfos bzw. Uploadinfos oder Sabbatgruß
 - Editor (Fragen / Bibeltexte auswählen, die angezeigt werden)
 

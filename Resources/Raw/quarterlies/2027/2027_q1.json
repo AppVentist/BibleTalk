@@ -6,17 +6,77 @@
     {
       "number": 1,
       "title": "Apokalyptische Prophezeiungen deuten",
-      "memoryVerse": "TestVers",
-      "description": "Testbeschreibung",
-      "startingQuestion": "TestFrage",
+      "memoryVerse": "„Daniel fing an vor dem König und sprach: Das Geheimnis, nach dem der König fragt, vermögen die Weisen, Zauberer, Zeichendeuter und Sternkundigen dem König nicht zu sagen. Aber es ist ein Gott im Himmel, der Geheimnisse offenbart. Der hat dem König Nebukadnezar kundgetan, was am Ende der Tage geschehen soll.“ (Dan 2,27-28)",
+      "description": "Gott kenn die Vergangenheit und die Zukunft. Durch Symbole und Bilder zeigt er uns ihre Bedeutung. Wie man diese versteht, haben wir diese Woche betrachtet.",
+      "startingQuestion": "",
       "questions": [
         {
-          "label": "Genesis 1,1",
-          "passages": [ "genesis 1,1" ],
+          "label": "Daniel 2,37-40; 8,20-21",
+          "passages": [ "Dan 2,37-40", "Dan 8,20-21" ],
+          "parallelPassages": [ "Dan 2,21.27-28 (Gott lenkt)", "Dan 7,17.23 (Tiere = Königreiche)", "Dan 11,2-4", "Jes 46,9-10 (Vorhersagen)", "Joh 14,29 (Glaubensstärkung)" ],
+          "bibleQuestion": [
+            "Die Prophezeiung beschreibt eine kontinuierliche geschichtliche Abfolge von vier Weltreichen. Wie können wir anhand der Selbstauslegung (sola scriptura) die Weltreiche identifizieren?"
+          ],
+          "applicationQuestion": [
+            "Wie können wir beim Studium apokalyptischer Prophezeiungen sicherstellen, dass wir nicht unsere eigenen Vorstellungen hineinlesen?"
+          ],
+          "addedQuestions": [
+            "Die Bibel beschreibt erfüllte Prophezeiungen, die hinter uns liegen. Was bewirken jedoch die noch uns bevorstehenden Prophezeiungen in deinem Glaubensleben?"
+          ],
+          "conclusionQuestion": "Was ist dir heute bewußt geworden? Wofür möchtest du bitten und danken?",
+          "theologicalKeyPoints": {},
+          "impulseAnswers": {
+            "b1": [
+              "Bibel legt sich selber aus",
+              "Parallele Darstellung derselben Mächte durch unterschiedliche Symbole",
+              "Identifikation Babylons durch das golgende Haupt",
+              "Identifikation Medo-Persiens & Griechenland in Dan 8",
+              "Dan 2 & Dan 8 zusammenführen"
+            ],
+            "a1": [
+              "Biblische Erklärung der Symbole und Bilder suchen",
+              "Kontext beachten",
+              "Parallele Prophezeiungen beachten und vergleichen",
+              "Historische Hintergründe recherchieren",
+              "Unterscheiden zwischen biblischen 'Aussagen' und 'Schlussfolgerungen' unterscheiden",
+              "Vorgefasste Meinungen hinterfragen - Spekulationen vermeiden"
+            ],
+            "z1": [
+              "Erfüllte Prophezeiungen stärken den Glauben in Gottes Wort",
+              "Zeigen Gottes souveränes Wirken für die Zukunft",
+              "Lehren Geduld gegenüber noch nicht eingetretenen Ereignissen",
+              "Gottes Handeln ist nicht willkürlich"
+            ]
+          }
+        },
+        {
+          "label": "",
+          "passages": [ "" ],
+          "parallelPassages": [ "" ],
+          "bibleQuestion": [
+            ""
+          ],
+          "applicationQuestion": [
+            ""
+          ],
+          "addedQuestions": [ "" ],
+          "conclusionQuestion": "",
+          "theologicalKeyPoints": {},
+          "impulseAnswers": {
+            "b1": [],
+            "a1": [],
+            "z1": []
+          }
+        },
+        {
+          "label": "",
+          "passages": [ "" ],
           "parallelPassages": [ "" ],          
-          "bibleQuestion": [ "Test1" ],
-          "applicationQuestion": [ "Test2" ],
-          "addedQuestions": [ "Test3" ],
+          "bibleQuestion": [ "" ],
+          "applicationQuestion": [ "" ],
+          "addedQuestions": [ "" ],
+          "conclusionQuestion": "",
+          "theologicalKeyPoints": {},
           "impulseAnswers": {
             "b1": [],
             "a1": [],
@@ -28,8 +88,8 @@
     //{
     //  "number": 2,
     //  "title": "Daniel 2 und 7: Das Einmaleins der apokalyptischen Prophezeiungen",
-    //  "memoryVerse": "",
-    //  "description": "",
+    //  "memoryVerse": "„Aber das Reich und die Macht und die Gewalt über die Königreiche unter dem ganzen Himmel wird dem Volk der Heiligen des Höchsten gegeben werden, dessen Reich ewig ist, und alle Mächte werden ihm dienen und gehorchen.“ (Dan 2,27)",
+    //  "description": "Letzte Woche haben wir Daniel 2 und 7 studiert und ihre geschichtliche Abfolge: Babylon, Medo-Persien, Griechenland und Rom - heidnisch und päpstlich.",
     //  "startingQuestion": "",
     //  "questions": [
     //    {
@@ -39,6 +99,8 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
+    //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
     //        "a1": [],
@@ -50,8 +112,8 @@
     //{
     //  "number": 3,
     //  "title": "Der Menschensohn und das letzte Gericht",
-    //  "memoryVerse": "",
-    //  "description": "",
+    //  "memoryVerse": "„Da ergoss sich ein langer feuriger Strom und brach vor ihm hervor. Tausendmal Tausende dienten ihm, und zehntausendmal Zehntausende standen vor ihm. Das Gericht wurde gehalten und die Bücher wurden aufgetan.“ (Dan 7,10)",
+    //  "description": "Daniel 7 beschreibt eine himmlische Gerichtsszene, welche vor der Wiederkunft Jesu stattfinden wird.",
     //  "startingQuestion": "",
     //  "questions": [
     //    {
@@ -61,6 +123,8 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
+    //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
     //        "a1": [],
@@ -72,8 +136,8 @@
     //{
     //  "number": 4,
     //  "title": "Daniel 8: Der Fürst der himmlischen Heerscharen",
-    //  "memoryVerse": "",
-    //  "description": "",
+    //  "memoryVerse": "„Und Gabriel trat nahe zu mir. Ich erschrak aber, als er kam, und fiel auf mein Angesicht. Er aber sprach zu mir: Begreife, Menschenkind! Dies Gesicht gilt der Zeit des Endes.“ (Dan 8,17)",
+    //  "description": "Daniel 8 beschreibt den großen Kampf auf historischer und auf geistlicher Ebene. Dabei spielt das kleine Horn eine besondere Rolle.",
     //  "startingQuestion": "",
     //  "questions": [
     //    {
@@ -83,6 +147,8 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
+    //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
     //        "a1": [],
@@ -94,8 +160,8 @@
     //{
     //  "number": 5,
     //  "title": "Daniel 9: Das Kommen des Messias",
-    //  "memoryVerse": "",
-    //  "description": "",
+    //  "memoryVerse": "„Aber er ist um unsrer Missetat willen verwundet und um unsrer Sünde willen zerschlagen. Die Strafe liegt auf ihm, auf dass wir Frieden hätten, und durch seine Wunden sind wir geheilt.“ (Jes 53,5)",
+    //  "description": "Daniel 9 beschreibt Jesus als Messias - den Gesalbten - und sein Erlösungswerk noch vor seiner Menschwerdung.",
     //  "startingQuestion": "",
     //  "questions": [
     //    {
@@ -105,6 +171,8 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
+    //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
     //        "a1": [],
@@ -116,7 +184,7 @@
     //{
     //  "number": 6,
     //  "title": "Der eschatologische Versöhnungstag",
-    //  "memoryVerse": "",
+    //  "memoryVerse": "„So also mussten die Abbilder der himmlischen Dinge gereinigt werden; die himmlischen Dinge selbst aber müssen bessere Opfer haben als jene.“ (Heb 9,23)",
     //  "description": "",
     //  "startingQuestion": "",
     //  "questions": [
@@ -127,6 +195,8 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
+    //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
     //        "a1": [],
@@ -138,7 +208,7 @@
     //{
     //  "number": 7,
     //  "title": "Matthäus 24: Jesu Predigt über apokalyptishe Prophetie",
-    //  "memoryVerse": "",
+    //  "memoryVerse": "„Dann wird erscheinen das Zeichen des Menschensohns am Himmel. Und dann werden wehklagen alle Stämme der Erde und werden sehen den Menschensohn kommen auf den Wolken des Himmels mit großer Kraft und Herrlichkeit.“ (Mt 24,30)",
     //  "description": "",
     //  "startingQuestion": "",
     //  "questions": [
@@ -149,6 +219,8 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
+    //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
     //        "a1": [],
@@ -160,7 +232,7 @@
     //{
     //  "number": 8,
     //  "title": "Das Kind, die Gemeinde und der Drache: Offenbarung 12",
-    //  "memoryVerse": "",
+    //  "memoryVerse": "„Und sie haben ihn überwunden durch des Lammes Blut und durch das Wort ihres Zeugnisses und haben ihr Leben nicht geliebt bis hin zum Tod.“ (Off 12,11)",
     //  "description": "",
     //  "startingQuestion": "",
     //  "questions": [
@@ -171,6 +243,8 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
+    //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
     //        "a1": [],
@@ -182,7 +256,7 @@
     //{
     //  "number": 9,
     //  "title": "Der Drache gegen die Übrigen: Teil 1",
-    //  "memoryVerse": "",
+    //  "memoryVerse": "„Wenn jemand ins Gefängnis soll, dann wird er ins Gefängnis kommen; wenn jemand mit dem Schwert getötet werden soll, dann wird er mit dem Schwert getötet. Hier ist Geduld und Glaube der Heiligen!“ (Off 13,10)",
     //  "description": "",
     //  "startingQuestion": "",
     //  "questions": [
@@ -193,6 +267,8 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
+    //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
     //        "a1": [],
@@ -204,7 +280,7 @@
     //{
     //  "number": 10,
     //  "title": "Der Drache gegen die Übrigen: Teil 2",
-    //  "memoryVerse": "",
+    //  "memoryVerse": "„Und ich sah, und siehe, das Lamm stand auf dem Berg Zion und mit ihm hundertvierundvierzigtausend, die hatten seinen Namen und den Namen seines Vaters geschrieben auf ihrer Stirn.“ (Off 14,1)",
     //  "description": "",
     //  "startingQuestion": "",
     //  "questions": [
@@ -215,6 +291,8 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
+    //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
     //        "a1": [],
@@ -226,7 +304,7 @@
     //{
     //  "number": 11,
     //  "title": "Die dreifache Engelsbotschaft: Offenbarung 14,1-12",
-    //  "memoryVerse": "",
+    //  "memoryVerse": "„Und er sprach mit großer Stimme: Fürchtet Gott und gebt ihm die Ehre; denn die Stunde seines Gerichts ist gekommen! Und betet an den, der gemacht hat Himmel und Erde und Meer und die Wasserquellen!“ (Off 14,7)",
     //  "description": "",
     //  "startingQuestion": "",
     //  "questions": [
@@ -237,6 +315,8 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
+    //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
     //        "a1": [],
@@ -248,7 +328,7 @@
     //{
     //  "number": 12,
     //  "title": "Der Höhepunkt der apokalyptischen Erwartung: Die selige Hoffnung",
-    //  "memoryVerse": "",
+    //  "memoryVerse": "„Es spricht, der dies bezeugt: Ja, ich komme bald. – Amen, komm, Herr Jesus! Die Gnade des Herrn Jesus sei mit allen!“ (Off 22,20-21)",
     //  "description": "",
     //  "startingQuestion": "",
     //  "questions": [
@@ -259,6 +339,8 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
+    //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
     //        "a1": [],
@@ -270,7 +352,7 @@
     //{
     //  "number": 13,
     //  "title": "Vorbereitung auf die apokalyptische Vollendung",
-    //  "memoryVerse": "",
+    //  "memoryVerse": "„Und er ist gekommen und hat im Evangelium Frieden verkündigt euch, die ihr fern wart, und Frieden denen, die nahe waren. (…) So seid ihr nun nicht mehr Gäste und Fremdlinge, sondern Mitbürger der Heiligen und Gottes Hausgenossen.“ (Eph 2,17.19)",
     //  "description": "",
     //  "startingQuestion": "",
     //  "questions": [
@@ -281,6 +363,8 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
+    //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
     //        "a1": [],
@@ -303,6 +387,8 @@
     //      "bibleQuestion": [ "" ],
     //      "applicationQuestion": [ "" ],
     //      "addedQuestions": [ "" ],
+    //      "conclusionQuestion": "",
+    //      "theologicalKeyPoints": {},
     //      "impulseAnswers": {
     //        "b1": [],
     //        "a1": [],
