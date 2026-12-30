@@ -124,7 +124,7 @@ namespace BibleTalk.ViewModels
         }
 
         // Blöcke aus der JSON in einzelne Schritte auflösen.
-        // Reihenfolge je Block: Gesprächsfragen, Anwendungsfragen, Zusatzfragen.
+        // Reihenfolge je Block: Gesprächs-, Anwendungs-, Zusatz- und Abschlussfragen.
         private void BuildSteps(Topic topicValue)
         {
             Steps.Clear();
@@ -209,6 +209,7 @@ namespace BibleTalk.ViewModels
                 Add(question.BibleQuestion, QuestionKind.Bible);
                 Add(question.ApplicationQuestion, QuestionKind.Application);
                 Add(question.AddedQuestions, QuestionKind.Added);
+                Add(question.ConclusionQuestion, QuestionKind.Conclusion);
             }
 
             CurrentIndex = 0;
