@@ -12,44 +12,34 @@ namespace BibleTalk.ViewModels
     // trägt aber den Kontext ihres Blocks (Abschnitt, Bibelstelle, Text) mit.
     //
     // Bibeltext-Karte und Notizfeld stecken in BibleStepViewModel.
-    public partial class QuestionStepViewModel : BibleStepViewModel
+    public partial class QuestionStepViewModel(
+        int number,
+        int sectionNumber,
+        string sectionLabel,
+        string? bibleReference,
+        string? bibleText,
+        IReadOnlyList<string> passages,
+        QuestionKind kind,
+        string text,
+        INoteService? notes = null,
+        string? noteKey = null,
+        string? notePrompt = null,
+        bool showNote = false)
+        : BibleStepViewModel(
+            bibleText, passages, notes, noteKey,
+            kind == QuestionKind.Conclusion ? "Wofür möchtest du danken und bitten?" : notePrompt,
+            showNote)
     {
-        public QuestionStepViewModel(
-            int number,
-            int sectionNumber,
-            string sectionLabel,
-            string? bibleReference,
-            string? bibleText,
-            IReadOnlyList<string> passages,
-            QuestionKind kind,
-            string text,
-            INoteService? notes = null,
-            string? noteKey = null,
-            string? notePrompt = null,
-            bool showNote = false)
-            : base(
-                  bibleText, passages, notes, noteKey,
-                  kind == QuestionKind.Conclusion ? "Wofür möchtest du danken und bitten?" : notePrompt, 
-                  showNote)
-        {
-            Number = number;
-            SectionNumber = sectionNumber;
-            SectionLabel = sectionLabel;
-            BibleReference = bibleReference;
-            Kind = kind;
-            Text = text;
-        }
-
         // Fortlaufende Nummer über alle Fragen des Themas hinweg.
-        public int Number { get; }
+        public int Number { get; } = number;
 
-        public int SectionNumber { get; }
+        public int SectionNumber { get; } = sectionNumber;
         public bool IsFirstInSection { get; init; }
-        public string SectionLabel { get; }
-        public string? BibleReference { get; }
+        public string SectionLabel { get; } = sectionLabel;
+        public string? BibleReference { get; } = bibleReference;
 
-        public QuestionKind Kind { get; }
-        public string Text { get; }
+        public QuestionKind Kind { get; } = kind;
+        public string Text { get; } = text;
 
         public IReadOnlyList<string> ImpulseAnswers { get; init; } = [];
         public bool HasImpulseAnswers => ImpulseAnswers.Count > 0;
@@ -105,10 +95,18 @@ namespace BibleTalk.ViewModels
             _ => Color.FromArgb("#2E5797")
         };
 
-        // Die Blocküberschrift enthält meist schon die Bibelstelle.
-        // Nur wenn ein eigenes bibleReference-Feld gefüllt ist, hat es Vorrang.
-        public string ReferenceDisplay =>
-            string.IsNullOrWhiteSpace(BibleReference) ? SectionLabel : BibleReference!;
+        public string ReferenceDisplay => Kind switch
+        {
+            QuestionKind.Conclusion => "Dank & Fürbitte",
+            _ when string.IsNullOrWhiteSpace(BibleReference) => SectionLabel,
+            _ => BibleReference!
+        };
+        //public bool ShowsBibleReference => Kind != QuestionKind.Conclusion;
+
+        //// Die Blocküberschrift enthält meist schon die Bibelstelle.
+        //// Nur wenn ein eigenes bibleReference-Feld gefüllt ist, hat es Vorrang.
+        //public string ReferenceDisplay =>
+        //    string.IsNullOrWhiteSpace(BibleReference) ? SectionLabel : BibleReference!;
 
         // Kurzform des Fragentyps - Bestandteil des Notiz-Schlüssels
         public static string KindKey(QuestionKind kind) => kind switch

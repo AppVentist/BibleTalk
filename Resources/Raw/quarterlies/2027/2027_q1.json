@@ -21,9 +21,9 @@
             "Wie können wir beim Studium apokalyptischer Prophezeiungen sicherstellen, dass wir nicht unsere eigenen Vorstellungen hineinlesen?"
           ],
           "addedQuestions": [
-            "Die Bibel beschreibt erfüllte Prophezeiungen, die hinter uns liegen. Was bewirken jedoch die noch uns bevorstehenden Prophezeiungen in deinem Glaubensleben?"
+            "Die Bibel beschreibt Prophezeiungen, die sich erfüllt haben und hinter uns liegen. Was bewirkt es in deinem Glaubensleben, zu wissen, dass uns noch bevorstehende Prophezeiungen erwarten?"
           ],
-          "conclusionQuestion": "Was ist dir heute bewußt geworden?",
+          "conclusionQuestion": "",
           "theologicalKeyPoints": {
             "b1": [
               "Das Ziel prophetischer Auslegung besteht nicht allein darin, geschichtliche Ereignisse zu identifizieren, sondern Gottes Zuverlässigkeit zu erkennen und in seine zukünftigen Verheißungen zu vertrauen!"
@@ -54,37 +54,128 @@
           }
         },
         {
-          "label": "",
-          "passages": [ "" ],
-          "parallelPassages": [ "" ],
+          "label": "Matthäus 24,15-16",
+          "passages": [ "Mt 24,15-16" ],
+          "parallelPassages": [ "Dan 9,26-27", "Dan 11,31", "Dan 12,11", "Mk 13,14", "Lk 21,20-21", "Off 1,3" ],
           "bibleQuestion": [
-            ""
+            "Wir wollen apokalyptische Prophezeiungen richtig deuten. Doch warum verweist wohl Jesus hier auf den Propheten Daniel?"
           ],
           "applicationQuestion": [
-            ""
+            "Prophezeiungen können furchteinflößend sein. Wie können wir die prophetischen Warnungen ernst nehmen – ohne in Angst oder Spekulation zu verfallen?"
           ],
-          "addedQuestions": [ "" ],
+          "addedQuestions": [
+            "Welchen Sinn hat das Wissen über zukünftige Ereignisse, wenn es keine Veränderung in meinem Leben bewirkt?"
+          ],
           "conclusionQuestion": "",
-          "theologicalKeyPoints": {},
+          "theologicalKeyPoints": {
+            "b1": [
+              "Jesus nimmt Bezug auf Dan 9,27; 11,31; 12,11. Dadurch zeigt Jesus, wie apokalyptische Prophezeiungen anhand der Heiligen Schrift gedeutet und auf hisorische Entwicklungen gedeutet werden können."
+            ]
+          },
           "impulseAnswers": {
-            "b1": [],
-            "a1": [],
-            "z1": []
+            "b1": [
+              "Jesus nimmt Bezug auf Dan 9,27; 11,31; 12,11",
+              "Bestätigung der Autorität Prophetischer Schriften",
+              "Verbindung alttestamentlicher und neutestamentlicher Prophezeiungen",
+              "Daniel liefert einen Schlüssel zum Verständnis der Aussagen Jesu",
+              "Sola scriptura = die Bibel legt sich selber aus"
+            ],
+            "a1": [
+              "Regelmäßiges Bibelstudium hilft, Gottes Wort besser zu verstehen",
+              "Aussagen im Kontext betrachten",
+              "Aktuelle Ereignisse nicht vorschnell prophetisch einordnen",
+              "Geistliche Reife fördern, anstatt Sensationsgeilheit",
+              "Sich mit der Wiederkunft Jesu trösten"
+            ],
+            "z1": [
+              "Wissen allein ersetzt nicht den Glauben / Gehorsam",
+              "Göttliche Warnunen sollen den Menschen bewahren durch Änderung ihres Lebensstils",
+              "Prophetie fördert Wachsamkeit und bringt Verantwortung",
+              "Stärkt das Vertrauen in Gottes Zusagen",
+              "Die Vorbereitung auf die Wiederkunft Jesu ist das Ziel dessen"
+            ]
           }
         },
         {
-          "label": "",
-          "passages": [ "" ],
-          "parallelPassages": [ "" ],          
-          "bibleQuestion": [ "" ],
-          "applicationQuestion": [ "" ],
-          "addedQuestions": [ "" ],
+          "label": "Offenbarung 1,1",
+          "passages": [ "Off 1,1" ],
+          "parallelPassages": [ "Dan 2,28-30", "Dan 8,15-17", "Sach 4,2-6", "Sach 4,10", "Off 5,6", "Off 22,6" ],
+          "bibleQuestion": [
+            "Apokalyptische Texte verwenden häufig Symbole (\"kundgetan\" kann auch mit \"symbolisiert\" übersetzt werden). Welche Aufgabe haben sie? Warum verwendet Gott in apokalyptischen Prophezeiungen Symbole, anstatt alle Ereignisse direkt zu beschreiben?"
+          ],
+          "applicationQuestion": [
+            "Wie gehen wir beim Bibelstudium vor, wenn uns ein prophetisches Symbol begegnet, dessen Bedeutung wir nicht kennen?"
+          ],
+          "addedQuestions": [
+            "Welche Gefahren können entstehen, wenn wir Symbole außerhalb ihres biblischen Kontextes deuten?"
+          ],
           "conclusionQuestion": "",
-          "theologicalKeyPoints": {},
+          "theologicalKeyPoints": {
+            "b1": [
+              "Die Bedeutung prophetischer Symbole wird nicht vom Ausleger bestimmt, sondern muss vom Ausleger anhand der Heiligen Schrift erschlossen werden durch sorgfältige Untersuchung des biblischen, literarischen und geschichtlichen Zusammehangs!"
+            ]
+          },
           "impulseAnswers": {
-            "b1": [],
-            "a1": [],
-            "z1": []
+            "b1": [
+              "Ein Symbol kann mehrere Bedeutungen haben und somit komplexe Zusammenhänge vermitteln",
+              "Symbole vermitteln Prinzipien, die ewig gültig sind. Ereignisse sind begrenzt",
+              "Jahrtausende historische Ereignisse werden so in wenigen Bildern dargestellt und miteinander verknüpft (AT + NT)",
+              "Symbole können 'außerirdische' Wirklichkeiten darstellen",
+              "Regen zum aktiven Studium an - anstatt passive Kenntnisnahme"
+            ],
+            "a1": [
+              "Den unmittelbaren Kontext beachten",
+              "Parallele Aussagen einbeziehen",
+              "Historische Hintergründe recherchieren",
+              "Offene Fragen aushalten, anstatt vorschnelle Antworten erzwingen"
+            ],
+            "z1": [
+              "Verallgemeinerung einzelner biblischer Aussagen",
+              "Falsche Schlussfolgerungen ziehen",
+              "Schafft Raum für Spekulationen",
+              "Verwechslung menschlicher Ideen mit biblischer Wahrheit",
+              "Führt zu falschen Erwartungen und Enttäuschungen"
+            ]
+          }
+        },
+        {
+          "label": "2. Thessalonicher 2,3-8",
+          "passages": [ "2Thess 2,3-8" ],
+          "parallelPassages": [ "1 Tim 4,1", "Dan 7,25-27", "Dan 11,36", "1 Kor 3,16-17", "Off 13,5-8", "Jes 11,4" ],
+          "bibleQuestion": [
+            "Paulus reagiert hier auf eine Verunsicherung der Thessalonicher hinsichtlich der Wiederkunft Jesu (V. 1-2). Wie vermittelt der Apostel den Gläubigen Sicherheit im Umgang mit apokalyptischer Prophetie?"
+          ],
+          "applicationQuestion": [
+            "Wie können wir uns heute vor religiöser Täuschung und spekulativen Prophezeiungen schützen?"
+          ],
+          "addedQuestions": [
+            "Worauf wollen wir stets den Blick richten, bei allen schrecklichen apokalyptischen Beschreibungen?"
+          ],
+          "conclusionQuestion": "Was ist dir heute bewusst geworden?",
+          "theologicalKeyPoints": {
+            "b1": [
+              "Der Abschnitt verdeutlich insbesondere das historizistische Auslegungsprinzip. Apokalyptische Prophezeiungen können einen zusammenhängenden geschichtlichen Zeitraum von der Lebenszeit des Propheten bis zur Wiederkunft Jesu umfassen!"
+            ]
+          },
+          "impulseAnswers": {
+            "b1": [
+              "Warnung: Ein Glaubensabfall entwickelt sich schrittweise",
+              "Eine Macht verindert seine vollständige Entfaltung - Gott hat die Kontrolle",
+              "Der \"Mensch der Bosheit\" (gr. \"Mensch der Sünde\") verkörpert eine Macht, die gegen Gott rebelliert. Paulus entlarvt diese Macht",
+              "Christus beendet diese Herrschaft der Gesetzlosigkeit",
+              "Appelliert an die zuvor geschriebenen Warnungen"
+            ],
+            "a1": [
+              "Geistliche Beziehung zu Gott pflegen",
+              "Prophetische Deutungen geschichtlich überprüfen",
+              "Aufeinander als Gemeinde acht haben",
+              "Sensationelle Ideen mit anderen durchdenken"
+            ],
+            "z1": [
+              "Auf Jesus Christus",
+              "Auf die Bibel als Gottes Wort",
+              "Zusammenrücken zum Leib Christi"
+            ]
           }
         }
       ]

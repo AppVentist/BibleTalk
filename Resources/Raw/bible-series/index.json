@@ -1,0 +1,8 @@
+{
+  // Reihenfolge hier = Reihenfolge in der App
+  "series": [
+    { "id": "evangelien", "file": "bible-series/evangelien.json" },
+    { "id": "bergpredigt", "file": "bible-series/bergpredigt.json" },
+    { "id": "epheserbrief", "file": "bible-series/epheserbrief.json" }
+  ]
+}

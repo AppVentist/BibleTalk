@@ -48,6 +48,27 @@ man kann eine Datei also schon vorbereiten, bevor sie sichtbar wird.
   Start ohne Internet die mitgelieferten Fallback-Dateien.
 - Ist eine einzelne Heft-Datei fehlerhaft, werden die übrigen Hefte trotzdem angezeigt.
 
+## Themenkatalog pflegen
+
+Die drei Themenquellen haben jeweils einen eigenen `index.json` mit einer
+`series`-Liste.
+
+| Ordner unter `Resources/Raw` | Inhalt |
+|---|---|
+| `conversations/` | Einzelthemen für einen Gesprächsabend |
+| `discipleship/` | Jüngerschaftskurse mit mehreren Einheiten |
+| `bible-series/` | Bibelreihen mit mehreren Abenden |
+
+Setze bei jedem veröffentlichten Thema `"category"` auf `"Alltag"`, `"Glaube"`
+oder `"Bibel"`. Eine Reihe kann Einheiten verschiedener Kategorien enthalten.
+In der Bereichsansicht öffnet sie die Einheiten der gewählten Kategorie.
+Die globale Suche findet jede Einheit einzeln.
+
+Bei einer Dateiumbenennung den `file`-Eintrag im Index aktualisieren und die
+bestehenden Serien-IDs und Themennummern beibehalten. Stelle bei Updates über
+GitHub den Index und die zugehörigen Dateien gemeinsam unter den neuen Pfaden
+bereit.
+
 ## JSON-Struktur einer Heft-Datei
 
 ```json

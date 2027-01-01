@@ -16,12 +16,12 @@ public partial class MainViewModel : ObservableObject
     public ObservableCollection<SeriesItemViewModel> Quarterlies { get; } = [];
     [ObservableProperty] private bool isLoading;
     [ObservableProperty] private bool isRefreshing;
-    [ObservableProperty] private ConversationItemViewModel? resume;
+    [ObservableProperty] private CatalogTopicViewModel? resume;
     [ObservableProperty] private string? errorMessage;
     public bool HasResume => Resume is not null;
     public bool HasNoResume => Resume is null;
     public bool HasError => !string.IsNullOrEmpty(ErrorMessage);
-    partial void OnResumeChanged(ConversationItemViewModel? value)
+    partial void OnResumeChanged(CatalogTopicViewModel? value)
     {
         OnPropertyChanged(nameof(HasResume));
         OnPropertyChanged(nameof(HasNoResume));
@@ -44,7 +44,7 @@ public partial class MainViewModel : ObservableObject
                 _content.GetSeriesAsync("quarterlies/index.json", SeriesKind.Quarterly),
                 _content.GetSeriesAsync("conversations/index.json", SeriesKind.Conversation),
                 _content.GetSeriesAsync("discipleship/index.json", SeriesKind.Discipleship),
-                _content.GetSeriesAsync("homegroups/index.json", SeriesKind.Homegroup));
+                _content.GetSeriesAsync("bible-series/index.json", SeriesKind.BibleSeries));
             _all.Clear(); _all.AddRange(groups.SelectMany(x => x).Where(x => x.Topics.Count > 0));
             Quarterlies.Clear();
             foreach (var series in _all.Where(x => x.Kind == SeriesKind.Quarterly).Take(4))
@@ -71,12 +71,12 @@ public partial class MainViewModel : ObservableObject
     }
     
     [RelayCommand]
-    private Task DiscoverAsync(string? category) => Shell.Current.GoToAsync(
-        nameof(DiscoverPage),
+    private Task OpenTopicCatalogAsync(string? category) => Shell.Current.GoToAsync(
+        nameof(TopicCatalogPage),
         new ShellNavigationQueryParameters
         {
             ["Category"] = category ?? "",
-            ["SeriesList"] = _all.Where(series => series.Kind is SeriesKind.Homegroup or SeriesKind.Discipleship or SeriesKind.Conversation).ToArray()
+            ["SeriesList"] = _all.Where(series => series.Kind is SeriesKind.BibleSeries or SeriesKind.Discipleship or SeriesKind.Conversation).ToArray()
         });
     [RelayCommand]
     private Task OpenArchiveAsync() => Shell.Current.GoToAsync(

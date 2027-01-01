@@ -45,8 +45,8 @@ namespace BibleTalk
             //builder.Services.AddTransient<FeedbackViewModel>();
             builder.Services.AddTransient<MainPage>();
             builder.Services.AddTransient<MainViewModel>();
-            builder.Services.AddTransient<DiscoverPage>();
-            builder.Services.AddTransient<DiscoverViewModel>();
+            builder.Services.AddTransient<TopicCatalogPage>();
+            builder.Services.AddTransient<TopicCatalogViewModel>();
             builder.Services.AddTransient<ArchivePage>();
             builder.Services.AddTransient<ArchiveViewModel>();
             builder.Services.AddTransient<SeriesPage>();

@@ -42,7 +42,7 @@ namespace BibleTalk.ViewModels
         public string ActionLabel => _series.Kind switch
         {
             SeriesKind.Discipleship => "Einheit öffnen",
-            SeriesKind.Homegroup => "Abend öffnen",
+            SeriesKind.BibleSeries => "Abend öffnen",
             _ => "Gesprächsfragen"
         };
 

@@ -30,7 +30,11 @@ namespace BibleTalk.Services
                 Preferences.Default.Set(key, value);
         }
 
-        public string BuildKey(Series series, Topic topic, string sectionId) =>
-            $"note:{series.Kind}:{series.Slug}:{topic.Number}:{sectionId}";
+        public string BuildKey(Series series, Topic topic, string sectionId)
+        {
+            // Bereits gespeicherte Notizen zu Bibelreihen verwenden den früheren Seriennamen.
+            var kind = series.Kind == SeriesKind.BibleSeries ? "Homegroup" : series.Kind.ToString();
+            return $"note:{kind}:{series.Slug}:{topic.Number}:{sectionId}";
+        }
     }
 }

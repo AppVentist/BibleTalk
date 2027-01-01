@@ -112,7 +112,7 @@ namespace BibleTalk.ViewModels
         // getippt wurde. Jeder neue Tastendruck verwirft den vorherigen Lauf.
         partial void OnNoteChanged(string value)
         {
-            if (!CanStore)
+            if (!ShowNote)
                 return;
 
             _saveCts?.Cancel();
@@ -146,7 +146,7 @@ namespace BibleTalk.ViewModels
         // Verzoegerung haengen bleiben.
         public void FlushNote()
         {
-            if (!CanStore)
+            if (!ShowNote)
                 return;
 
             _saveCts?.Cancel();
@@ -155,7 +155,5 @@ namespace BibleTalk.ViewModels
 
             _notes!.Set(_noteKey!, Note);
         }
-
-        private bool CanStore => _notes is not null && !string.IsNullOrWhiteSpace(_noteKey);
     }
 }

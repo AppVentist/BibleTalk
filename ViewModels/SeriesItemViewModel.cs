@@ -10,7 +10,13 @@ namespace BibleTalk.ViewModels
     // DataTemplate kein RelativeSource-Binding.
     public partial class SeriesItemViewModel : ObservableObject
     {
-        public SeriesItemViewModel(Series series) => Series = series;
+        private readonly IReadOnlyList<Topic>? _topics;
+
+        public SeriesItemViewModel(Series series, IReadOnlyList<Topic>? topics = null)
+        {
+            Series = series;
+            _topics = topics;
+        }
 
         public Series Series { get; }
 
@@ -21,11 +27,11 @@ namespace BibleTalk.ViewModels
         [RelayCommand]
         private async Task OpenAsync()
         {
-            await Shell.Current.GoToAsync(nameof(SeriesPage),
-                new Dictionary<string, object>
-                {
-                    ["Series"] = Series
-                });
+            var query = new Dictionary<string, object> { ["Series"] = Series };
+            if (_topics is not null)
+                query["Topics"] = _topics;
+
+            await Shell.Current.GoToAsync(nameof(SeriesPage), query);
         }
     }
 }

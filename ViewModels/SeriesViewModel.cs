@@ -11,6 +11,7 @@ namespace BibleTalk.ViewModels
     {
         [ObservableProperty]
         private Series? series;
+        private IReadOnlyList<Topic>? _shownTopics;
 
         public ObservableCollection<TopicItemViewModel> Topics { get; } = [];
 
@@ -20,12 +21,19 @@ namespace BibleTalk.ViewModels
                 return;
 
             // Beim Zurücknavigieren ruft Shell erneut mit denselben Parametern auf, daher prüfen wir, ob die Serie bereits gesetzt ist
-            if (ReferenceEquals(Series, s) && Topics.Count > 0)
+            var shownTopics = query.TryGetValue("Topics", out var selected) && selected is IReadOnlyList<Topic> topics
+                ? topics
+                : s.Topics;
+            if (ReferenceEquals(Series, s) && ReferenceEquals(_shownTopics, shownTopics))
                 return;
 
             Series = s;
+            _shownTopics = shownTopics;
             Topics.Clear();
-            foreach (var topic in s.Topics.OrderByDescending(topic => topic.Number))
+            var orderedTopics = s.Kind == SeriesKind.Quarterly
+                ? shownTopics.OrderByDescending(topic => topic.Number)
+                : shownTopics.OrderBy(topic => topic.Number);
+            foreach (var topic in orderedTopics)
                 Topics.Add(new TopicItemViewModel(topic, s));
         }
     }

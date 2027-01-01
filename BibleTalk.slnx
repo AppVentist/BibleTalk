@@ -1,3 +1,5 @@
 <Solution>
-  <Project Path="BibleTalk.csproj" />
+  <Project Path="BibleTalk.csproj">
+    <Deploy Solution="Debug|*" />
+  </Project>
 </Solution>

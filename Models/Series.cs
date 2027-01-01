@@ -1,16 +1,15 @@
-﻿using System.Text.Json.Serialization;
+using System.Text.Json.Serialization;
 
 namespace BibleTalk.Models
 {
-    // Welchem Bereich eine Serie angehört. Steht bewusst NICHT in der JSON,
-    // sondern wird beim Laden gesetzt - so kann eine Datei nicht im falschen
-    // Bereich landen, nur weil jemand ein Feld vergisst.
+    // Das Format wird beim Laden anhand des Index gesetzt. Die Themenkategorie
+    // steht am einzelnen Thema. Die Werte werden für "Weiterlesen" gespeichert.
     public enum SeriesKind
     {
-        Quarterly,
-        Discipleship,
-        Homegroup,
-        Conversation
+        Quarterly = 0,
+        Discipleship = 1,
+        BibleSeries = 2,
+        Conversation = 3
     }
 
     // Eine Serie aus Themen: Quartalsheft, Jüngerschaft, Hauskreisthemen
@@ -39,7 +38,7 @@ namespace BibleTalk.Models
         public string TopicWord => Kind switch
         {
             SeriesKind.Discipleship => "Einheit",
-            SeriesKind.Homegroup => "Abend",
+            SeriesKind.BibleSeries => "Abend",
             _ => "Thema"
         };
 
@@ -64,7 +63,7 @@ namespace BibleTalk.Models
         public string TopicListHeader => Kind switch
         {
             SeriesKind.Discipleship => "Einheiten",
-            SeriesKind.Homegroup => "Abende",
+            SeriesKind.BibleSeries => "Abende",
             _ => "Themen"
         };
     }

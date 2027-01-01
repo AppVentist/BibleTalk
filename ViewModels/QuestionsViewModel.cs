@@ -160,6 +160,8 @@ namespace BibleTalk.ViewModels
                     if (texts is null)
                         return;
 
+                    var includeBibleContext = kind != QuestionKind.Conclusion;
+
                     // Zählt INNERHALB von Block und Fragentyp - dadurch bleibt
                     // der Schlüssel stabil, wenn an anderer Stelle im Thema
                     // eine Frage ergänzt oder entfernt wird.
@@ -182,8 +184,8 @@ namespace BibleTalk.ViewModels
                             sectionNumber,
                             label,
                             question.BibleReference,
-                            question.BibleText,
-                            question.ValidPassages,
+                            includeBibleContext ? question.BibleText : null,
+                            includeBibleContext ? question.ValidPassages : [],
                             kind,
                             text.Trim(),
                             _notes,
@@ -192,7 +194,7 @@ namespace BibleTalk.ViewModels
                             canStoreNotes)
                         {
                             IsFirstInSection = firstInSection,
-                            ParallelReferences = parallelReferences,
+                            ParallelReferences = includeBibleContext ? parallelReferences : [],
                             ImpulseAnswers = question.ImpulseAnswers?.GetValueOrDefault(questionKey)
                                 ?.Where(answer => !string.IsNullOrWhiteSpace(answer))
                                 .Select(answer => answer.Trim())
